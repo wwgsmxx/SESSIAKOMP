@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Компьютерлік желілер — 1 және 2 модуль (168 сұрақ)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #FFFFFF;
+      color: #111827;
+    }
+    .fade-in {
+      animation: fadeIn 0.18s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-white text-[#111827] min-h-screen antialiased selection:bg-[#2563EB] selection:text-white">
+
+  <!-- Fixed Pure White Top Navigation Bar -->
+  <header class="fixed top-0 left-0 right-0 z-40 bg-white border-b border-[#E5E7EB]">
+    <div class="max-w-[860px] mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-14 gap-3">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-8 h-8 rounded-lg bg-[#2563EB] flex items-center justify-center text-white shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+            </svg>
+          </div>
+          <h1 class="text-sm sm:text-base font-bold tracking-tight text-[#111827] truncate">
+            Компьютерлік желілер — 1 және 2 модуль
+          </h1>
+        </div>
+        <span class="text-xs font-medium text-[#4B5563] hidden md:inline shrink-0">
+          168 сұрақ • Пернетақта: 1–8, Enter, ←/→
+        </span>
+      </div>
+
+      <!-- 4 Main Navigation Tabs -->
+      <nav class="flex items-center gap-1 pb-2 overflow-x-auto no-scrollbar" aria-label="Негізгі бөлімдер">
+        <button data-tab="practice" class="nav-tab flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-semibold whitespace-nowrap transition-colors">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342" />
+          </svg>
+          <span>Дайындық</span>
+        </button>
+
+        <button data-tab="exam" class="nav-tab flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-semibold whitespace-nowrap transition-colors">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span>Емтихан</span>
+        </button>
+
+        <button data-tab="mistakes" class="nav-tab flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-semibold whitespace-nowrap transition-colors">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
+          </svg>
+          <span>Қатемен жұмыс</span>
+          <span id="mistakesNavBadge" class="hidden ml-0.5 px-1.5 py-0.5 text-[11px] font-bold rounded-full bg-[#DC2626] text-white leading-none">0</span>
+        </button>
+
+        <button data-tab="bank" class="nav-tab flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-semibold whitespace-nowrap transition-colors">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 6.75h12M8.25 12h12m-12 5.25h12M3.75 6.75h.007v.008H3.75V6.75zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zM3.75 12h.007v.008H3.75V12zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm-.375 5.25h.007v.008H3.75v-.008zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
+          </svg>
+          <span>Сұрақтар базасы</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-[860px] mx-auto px-4 sm:px-6 pt-28 sm:pt-32 pb-16">
+    <div id="appRoot" class="fade-in"></div>
+  </main>
+
+  <!-- Pure White Confirmation Modal -->
+  <div id="modalOverlay" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/25 p-4">
+    <div class="bg-white border border-[#E5E7EB] rounded-2xl max-w-md w-full p-6 shadow-xl fade-in">
+      <h3 id="modalTitle" class="text-lg font-bold text-[#111827] mb-2"></h3>
+      <p id="modalMessage" class="text-sm text-[#4B5563] mb-6 leading-relaxed"></p>
+      <div class="flex items-center justify-end gap-2.5">
+        <button id="modalCancelBtn" type="button" class="px-4 py-2 rounded-xl text-sm font-semibold text-[#111827] bg-white border border-[#E5E7EB] hover:bg-gray-50 transition-colors">
+          Бас тарту
+        </button>
+        <button id="modalConfirmBtn" type="button" class="px-4 py-2 rounded-xl text-sm font-semibold text-white bg-[#2563EB] hover:bg-blue-700 transition-colors">
+          Растау
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-[#E5E7EB] text-[#111827] text-sm font-semibold shadow-lg">
+    <span id="toastText"></span>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. COMPLETE 168-QUESTION DATASET (Module 1: 75 + Module 2: 93)
+    // =========================================================================
+    const RAW_QUESTIONS = [{"module": 1, "type": 1, "q": "A collection of computers and related devices connected in a way that allows them to share data, hardware, and software:", "correct": ["Computer network"], "wrong": ["System board network", "NVidia network", "Touch Screen network", "Students network"], "id": 1}, {"module": 1, "type": 1, "q": "A large database of unique IP addresses that correspond with domain names.", "correct": ["Domain Name System (DNS)"], "wrong": ["Name Domain System (NDS)", "System Domain Names (SDN)", "Disk Operating System (DOS)", "Domain name server (DNS)"], "id": 2}, {"module": 1, "type": 1, "q": "A popular network technology in which network nodes are connected by coaxial cable or twisted-pair wire.", "correct": ["Ethernet"], "wrong": ["Ring", "Token Ring", "Domain", "Star-ring"], "id": 3}, {"module": 1, "type": 1, "q": "A set of rules that allows network client computers to find and use the Internet address that corresponds to a domain name", "correct": ["Domain Name System"], "wrong": ["Database server software", "Dynamic Host Configuration Protocol", "Dynamic Host Communications protocol", "Static Host Transmission protocol"], "id": 4}, {"module": 1, "type": 1, "q": "Unique identifying numbers assigned to each computer connected to the Internet.", "correct": ["IP address"], "wrong": ["DNS address", "FTP address", "DNS address", "FDDI address"], "id": 5}, {"module": 1, "type": 1, "q": "The URL of the web page is set: http://www.sgzt.com/sgzt/archive/content/2005/03/043. Find the name of the protocol to access this information resource:", "correct": ["HTTP"], "wrong": ["sgzt/archive/content/2005/03/043", "com", "FTP", "IP"], "id": 6}, {"module": 1, "type": 1, "q": "The first global computer network had a name:", "correct": ["Arpanet"], "wrong": ["BITNet", "NSFnet", "Intranet", "Mailnet"], "id": 7}, {"module": 1, "type": 1, "q": "Type of physical transmission media which is the fastest:", "correct": ["Fibre-optic cable"], "wrong": ["Twisted-pair cable", "Coaxial cable", "Infra-red", "Unshielded cable"], "id": 8}, {"module": 1, "type": 1, "q": "Protocol which assigns IP address to client connect edin internetis:", "correct": ["DHCP"], "wrong": ["IP", "RPC", "HTTP", "TCP"], "id": 9}, {"module": 1, "type": 1, "q": "The most important network device which acts as a central distribution point for getting data to its destination.", "correct": ["router"], "wrong": ["hub", "switch", "gateway", "bridge"], "id": 10}, {"module": 1, "type": 1, "q": "A unique number assigned to a network interface card when it is manufactured which  is used for some low-level network functions and can also be employed to establish network security:", "correct": ["MAC address"], "wrong": ["IP address", "Window address", "OS address", "Computer address"], "id": 11}, {"module": 1, "type": 1, "q": "A series of numbers used to identify a network device which were originally used on the Internet, but now are the standard for assigning addresses to devices in virtually every type of computer network:", "correct": ["IP address"], "wrong": ["Window address", "OS address", "MAC address", "Computer address"], "id": 12}, {"module": 1, "type": 1, "q": "A data communications network that connects personal computers within a very limited geographical area—usually a single building. Its use a variety of wired and wireless technologies:", "correct": ["LAN (local area network)"], "wrong": ["SAN (small area network)", "GAN (great area network)", "MAN (middle area network)", "PAN (personal area network)"], "id": 13}, {"module": 1, "type": 1, "q": "Public high-speed network capable of voice and data transmission within a range of about 50 miles (80 km). For example local Internet service providers, small cable television companies, and local telephone companies:", "correct": ["MAN (metropolitan area network)"], "wrong": ["SAN (small area network)", "GAN (great area network)", "MAN (middle area network)", "PAN (personal area network)"], "id": 14}, {"module": 1, "type": 1, "q": "Type of networks covers a large geographical area and usually consists of several smaller networks, which might use different computer platforms and network technologies:", "correct": ["WAN (wide area network)"], "wrong": ["SAN (small area network)", "GAN (great area network)", "MAN (middle area network)", "PAN (personal area network)"], "id": 15}, {"module": 1, "type": 1, "q": "WWW stands for:", "correct": ["World Wide Web"], "wrong": ["World Wide Work", "We Will Work", "World Wide Wap", "World Wide Wi-Fi"], "id": 16}, {"module": 1, "type": 1, "q": "The abbreviation UTP in “UTP cable\" stands for:\"\"he abbreviation UTP in\"", "correct": ["unshielded twisted-pair"], "wrong": ["unified twisted-pair", "unified transfer protocol", "unshielded transfer protocol", "unanimous transfer protocol"], "id": 17}, {"module": 1, "type": 1, "q": "The abbreviation STP in STP cable\" stands for:", "correct": ["shielded twisted-pair"], "wrong": ["short twisted-pair", "shielded transfer protocol", "second twisted-pair", "standard temperature and pressure"], "id": 18}, {"module": 1, "type": 1, "q": "The number of bits made up the IP address:", "correct": ["32"], "wrong": ["8", "10", "20", "16"], "id": 19}, {"module": 1, "type": 1, "q": "A domain name in this link (www.msu.edu/infotech/page1/) is:", "correct": ["msu.edu"], "wrong": ["www.msu", "edu/infotech", "infotech/page1/", "edu/infotech/page1/"], "id": 20}, {"module": 1, "type": 1, "q": "The device extends a wired network by adding additional ports:", "correct": ["Hub"], "wrong": ["Switch", "Gateway", "Bridge", "Repeater"], "id": 21}, {"module": 1, "type": 1, "q": "The device intelligently facilitates communication among multiple devices on a network:", "correct": ["Switch"], "wrong": ["Hub", "Gateway", "Bridge", "Repeater"], "id": 22}, {"module": 1, "type": 1, "q": "The device joins two different types of networks, such as your home network and the Internet:", "correct": ["Gateway"], "wrong": ["Hub", "Switch", "Bridge", "Repeater"], "id": 23}, {"module": 1, "type": 1, "q": "The device connects two similar networks:", "correct": ["Bridge"], "wrong": ["Hub", "Switch", "Gateway", "Repeater"], "id": 24}, {"module": 1, "type": 1, "q": "The device extends the range of a network by restoring signals to maximum strength and retransmitting them:", "correct": ["Repeater"], "wrong": ["Hub", "Switch", "Gateway", "Bridge"], "id": 25}, {"module": 1, "type": 1, "q": "A dorm-room network covers a limited area and is an example of network.", "correct": ["local"], "wrong": ["wide", "narrow", "personal", "limited"], "id": 26}, {"module": 1, "type": 1, "q": "Types of physical topologies are:", "correct": ["Bus, star, ring"], "wrong": ["Triangle, star", "Quadrangle, line", "Sky, circle", "Cloud, rhombus"], "id": 27}, {"module": 1, "type": 1, "q": "Type of network on which computers are at a great distance from each other is:", "correct": ["Global network"], "wrong": ["Traffic", "Network diameter", "Local network", "Network bandwidth"], "id": 28}, {"module": 1, "type": 1, "q": "Binary IPv4 address 10101100000100000000010000010100 in decimal   number system is:", "correct": ["172.16.4.20"], "wrong": ["154.76.8.87", "345.65.8.87", "172.67.7.15", "156.56.9.15"], "id": 29}, {"module": 1, "type": 1, "q": "Concentrator that sends a signal from a node to the other nodes is:", "correct": ["Star"], "wrong": ["Network devices", "Bus", "Topology", "Ring"], "id": 30}, {"module": 1, "type": 1, "q": "A computer network that connects millions of computers across a number of countries:", "correct": ["Internet"], "wrong": ["Interface", "Webpage", "Inertial Navigation System", "Fiber optics"], "id": 31}, {"module": 1, "type": 1, "q": "All browsers use a computer-network protocol called:", "correct": ["HTTP"], "wrong": ["WWW", "NET", "COM", "ORG"], "id": 32}, {"module": 1, "type": 2, "q": "E-mail services:", "correct": ["E-mail system", "G- mail"], "wrong": ["S- mail", "D- mail", "K- mail", "Network cable connector"], "id": 33}, {"module": 1, "type": 2, "q": "An identifier that includes a user name, an @ symbol, and an e-mail server. It is used to route e-mail messages to their destination:", "correct": ["E-mail", "G-mail"], "wrong": ["S-mail", "D-mail", "K-mail", "Computer serial number"], "id": 34}, {"module": 1, "type": 2, "q": "A Web page is “written” in a formatting language called:", "correct": ["HTML", "Hyper Text Markup Language"], "wrong": ["HTTP", "ARPA", "TCP/IP", "ISP World wide web"], "id": 35}, {"module": 1, "type": 2, "q": "Twisted-pair cabling comes in several varieties. Links that can be used in both directions at the same time or only one way at a time", "correct": ["Full-duplex", "Half-duplex"], "wrong": ["All -duplex", "Single - duplex", "Twisted - pair", "Print-only mode"], "id": 36}, {"module": 1, "type": 2, "q": "Common transmission medium is the coaxial cable. Kinds of coaxial cable are widely used:", "correct": ["50-ohm cable", "75-ohm cable"], "wrong": ["25-ohm cable", "15 ohm cable", "10-ohm cable", "5-ohm cable"], "id": 37}, {"module": 1, "type": 2, "q": "Computer network has several advantages:", "correct": ["Data is easy to backup as all the data is stored on the file server.", "Sharing devices such as printers saves money"], "wrong": ["Viruses can spread to other computers throughout a computer network", "There is a danger of hacking, particularly with wide area", "Purchasing the network cabling and file servers can be expensive", "Every computer must have its own dedicated printer"], "id": 38}, {"module": 1, "type": 2, "q": "Computer network has several disadvantages:", "correct": ["Viruses can spread to other computers throughout a computer network", "If the file server breaks down the files on the file server become inaccessible"], "wrong": ["Data is easy to backup as all the data is stored on the file server.", "Sharing devices such as printers saves money.", "Files can easily be shared between users", "Users can share a printer over the network"], "id": 39}, {"module": 1, "type": 2, "q": "In a bus network all the workstations, servers and printers are joined to one cable. At each end of the cable network has some technique and device to stop signals.", "correct": ["Terminator", "Signals stop reflecting back down the bus"], "wrong": ["Subnet mask", "Sharing signals of devices to break it.", "Files can easily be shared between network", "The cable automatically increases the processor clock speed"], "id": 40}, {"module": 1, "type": 2, "q": "In a star network each device on the network has its own cable that connects central unit.", "correct": ["Switch", "Hub"], "wrong": ["Subnet", "Ethernet", "Network card", "CPU cooler"], "id": 41}, {"module": 1, "type": 2, "q": "Among the entries, specify the correct IP address of the computer:", "correct": ["198.15.19.216", "198.14.18.216"], "wrong": ["298.15.19.216", "200,6,201.13", "http://www.ipc.ru", "www.ip-address.com"], "id": 42}, {"module": 1, "type": 2, "q": "Commonly used network adresses:", "correct": ["IP address", "MAC address"], "wrong": ["Window address", "OS address", "Computer address", "Device address"], "id": 43}, {"module": 1, "type": 2, "q": "Disadvantages of wired technology:", "correct": ["Wired connections are limited in mobility", "Wires occasionally get tangled"], "wrong": ["Wired connections are fast", "Wired connections are secure", "Wired connections are simple to configure", "Wired connections have high bandwidth"], "id": 44}, {"module": 1, "type": 2, "q": "Examples of networks:", "correct": ["LAN (local area network)", "WAN (wide area network)"], "wrong": ["PAN (private area network)", "PAN (personal area network)", "SAN (small area network)", "LAN (late area network)"], "id": 45}, {"module": 1, "type": 2, "q": "Examples aren’t of networks:", "correct": ["LAN (late area network)", "MAN (middle area network)"], "wrong": ["MAN (metropolitan area network)", "PAN (personal area network)", "LAN (local area network)", "WAN (wide area network)"], "id": 46}, {"module": 1, "type": 2, "q": "Modem is a device or program that enables a computer to transmit data over:", "correct": ["telephone", "cable lines"], "wrong": ["minicomputer", "vacuum tubes", "earphones", "cellphone"], "id": 47}, {"module": 1, "type": 2, "q": "IP address formats are:", "correct": ["Binary", "Decimal"], "wrong": ["Octal", "Hexadecimal", "Fractional numbers", "Roman numerals"], "id": 48}, {"module": 1, "type": 2, "q": "Server is a computer which:", "correct": ["controls network", "gives users access to their network resources"], "wrong": ["supports a greater number of nodes", "provides a linear diagram", "filters the broadcast messages", "is generally used as a network protocol"], "id": 49}, {"module": 1, "type": 2, "q": "IP-address is:", "correct": ["a unique 32-bit identifier of IP interface has on the internet", "usually written, broken down into octets in decimal separated by a dot"], "wrong": ["controls the network", "contains files", "it is the method of computer connection", "stores a database"], "id": 50}, {"module": 1, "type": 2, "q": "Advantages of “ring” topology are:", "correct": ["Computers with equal access rights", "Network performance isn’t dependent on the number of the users"], "wrong": ["Easy to connect a new mode", "Simplicity of links", "Easy to change the cabling scheme", "Easy to rout a cable"], "id": 51}, {"module": 1, "type": 2, "q": "Coaxial cables:", "correct": ["Are chosen according to the needs of network", "Is characterized by its inflexibility"], "wrong": ["Easy to install", "Flexible", "Depend on the specific network requirements", "Inexpensive"], "id": 52}, {"module": 1, "type": 2, "q": "Web address is:", "correct": ["Uniform resource locator", "URL"], "wrong": ["WEB", "WWW", "IITU", "FTP"], "id": 53}, {"module": 1, "type": 3, "q": "There are main hardware components in network.", "correct": ["Switch", "Router", "Server"], "wrong": ["Splitter", "Streamer", "Plotter", "Administrator", "Printer"], "id": 54}, {"module": 1, "type": 3, "q": "Ethernet is a wired network technology, it has following types:", "correct": ["Fast Ethernet", "Gigabit Ethernet", "Ethernet"], "wrong": ["Terabit Ethernet", "Megabit Ethernet", "Slow Ethernet", "Slow Ethernet drive", "Fast Ethernet Drive"], "id": 55}, {"module": 1, "type": 3, "q": "Exchange of information in the network is between:", "correct": ["users", "users and processes", "processes of different network elements"], "wrong": ["computer networks", "exchange of information on the Web", "search engine", "physical means of connection", "Between disconnected devices without any communication channel"], "id": 56}, {"module": 1, "type": 3, "q": "The process of modulation and demodulation includes:", "correct": ["Analog signal", "Modem", "Digital signal"], "wrong": ["Microprocessor", "Interface", "Paper tray", "Cooling fan", "Power supply unit"], "id": 57}, {"module": 1, "type": 3, "q": "Types of cables:", "correct": ["Caoxial", "Fiber Optic", "Twisted Pair"], "wrong": ["Three pair", "Switch", "Router", "Glass", "Modem"], "id": 58}, {"module": 1, "type": 3, "q": "Types of topology of the network:", "correct": ["Star", "Bus", "Ring"], "wrong": ["Moon", "Car", "Hub", "Keyboard", "Scanner"], "id": 59}, {"module": 1, "type": 3, "q": "The cable groups listed below make up the foundation of the cable system:", "correct": ["Coaxial cable", "Twisted pair", "Fiber optic"], "wrong": ["Metallic", "Copper wire", "Power supply cable", "HDMI display cable", "USB charging cable"], "id": 60}, {"module": 1, "type": 3, "q": "Which of the following are advantages of Bus topology?", "correct": ["Low-cost cable", "Moderate data speeds (up to 10 Mbps)", "Familiar technology"], "wrong": ["Central point of failure is eliminated by a hub", "Easy reconfiguration without slowing the network", "Multiple redundant paths between nodes", "Hierarchical parent-child structure", "A cable fault does not affect communication"], "id": 61}, {"module": 1, "type": 3, "q": "Which of the following are disadvantages of Bus topology?", "correct": ["Signal collision when two nodes send simultaneously", "Attenuation (signal loss), so repeaters are needed", "Difficult troubleshooting; a cable fault disrupts all nodes"], "wrong": ["Failure of the central hub stops the whole network", "Very expensive broadband devices", "Requires n(n-1)/2 cables", "Data can pass only in one direction", "Needs a root node to work"], "id": 62}, {"module": 1, "type": 3, "q": "Which statements describe Ring topology?", "correct": ["Each device is connected to exactly two neighboring devices", "Transmission is unidirectional (Dual Ring makes it bidirectional)", "Repeaters are used when the number of nodes is large"], "wrong": ["All devices connect to a central hub", "It has a root node and descendant nodes", "There are multiple paths between any two computers", "All nodes connect to a single backbone cable by drop cables", "Number of cables = n(n-1)/2"], "id": 63}, {"module": 1, "type": 3, "q": "Which are disadvantages of Ring topology?", "correct": ["A breakdown of one station can lead to failure of the overall network", "Communication delay is proportional to the number of nodes", "Adding new devices slows down the network"], "wrong": ["Needs a very large number of redundant links", "Failure of the central hub stops communication", "Cannot use twisted pair cable", "Hubs used are very expensive", "Signals collide on a shared backbone cable"], "id": 64}, {"module": 1, "type": 3, "q": "Which statements about Star topology are correct?", "correct": ["All devices are connected to a single hub through cables", "The hub can be passive or active", "Active hubs have repeaters in them"], "wrong": ["Nodes are arranged in a parent-child hierarchy with a root node", "There is no central device and there are multiple paths", "All nodes share a single backbone cable", "Number of cables = n(n-1)/2", "Data moves around a closed loop through every node"], "id": 65}, {"module": 1, "type": 3, "q": "Which are advantages of Star topology?", "correct": ["Easily expandable: new stations are added to open hub ports", "Failure of one cable does not affect the entire network", "Supports about 100 Mbps; Ethernet 100BaseT is a popular example"], "wrong": ["It has no central point of failure", "Needs no hub or switch", "Supports only up to 10 Mbps", "Transmission is only unidirectional", "Cable routing is never a problem and no cabling is needed"], "id": 66}, {"module": 1, "type": 3, "q": "Which statements describe Tree topology?", "correct": ["It combines the characteristics of bus and star topologies", "The top-most node is called the root node", "Only one path exists between two nodes (parent-child hierarchy)"], "wrong": ["There are multiple paths between any two computers", "Each device is connected to exactly two neighbors", "It has no hierarchy", "Number of cables = n(n-1)/2", "It is used only for wireless networks"], "id": 67}, {"module": 1, "type": 3, "q": "Which are advantages of Tree topology?", "correct": ["Easily expandable: new devices can be added", "Easily manageable: the network is divided into star segments", "Error detection and correction are very easy"], "wrong": ["Devices for broadband transmission are cheap", "Failure of the main bus cable does not affect the network", "There are multiple redundant paths between nodes", "Reconfiguration is very easy", "No hubs or segments are required"], "id": 68}, {"module": 1, "type": 3, "q": "Which are disadvantages of Tree topology?", "correct": ["Devices required for broadband transmission are very costly", "Failure of the main bus cable damages the overall network", "Reconfiguration becomes difficult when new devices are added"], "wrong": ["Communication delay is proportional to the number of nodes", "It requires n(n-1)/2 cables", "Data is broadcast to all stations through a single lane", "It has no root node", "It cannot be expanded"], "id": 69}, {"module": 1, "type": 3, "q": "Which statements describe Mesh topology?", "correct": ["There are multiple paths from one computer to another", "It has no switch, hub or central computer as a central point", "The Internet is an example of mesh topology"], "wrong": ["Only one path exists between two nodes", "It has a root node and a parent-child hierarchy", "All stations are connected to a single backbone cable", "Transmission is only unidirectional around a ring", "All devices connect to a central hub"], "id": 70}, {"module": 1, "type": 3, "q": "Which statements about the use of Mesh topology are correct?", "correct": ["It is mainly used for WAN implementations where communication failures are critical", "It is mainly used for wireless networks", "The number of cables is calculated as n(n-1)/2"], "wrong": ["Number of cables = n-1", "It is used only in 802.3 Ethernet bus networks", "It requires a central hub to work", "It is used only for Personal Area Networks", "It always uses a root node"], "id": 71}, {"module": 1, "type": 3, "q": "Which statements about the categories of Mesh topology are correct?", "correct": ["Mesh topology is divided into fully connected and partially connected", "In a full mesh, each computer is connected to all computers in the network", "In a partial mesh, certain computers are connected to those they communicate with frequently"], "wrong": ["Dual mesh and single mesh", "In a partial mesh, every computer is connected to all others", "In a full mesh, only one path exists between two nodes", "Active mesh and passive mesh", "A full mesh needs fewer cables than a partial mesh"], "id": 72}, {"module": 1, "type": 3, "q": "Which are advantages of Mesh topology?", "correct": ["Reliable: a link breakdown does not affect communication between other computers", "Communication between nodes is very fast", "Adding new devices does not disrupt communication between other devices"], "wrong": ["Low cost, as it needs few devices and little transmission media", "Very easy to maintain and manage", "High efficiency because there are no redundant connections", "Uses the smallest number of cables of all topologies", "Fully controlled by a single central hub"], "id": 73}, {"module": 1, "type": 3, "q": "Which statements about Hybrid topology are correct?", "correct": ["It is a combination of various different topologies", "Connecting a ring topology and a bus topology results in a hybrid topology", "Connecting similar topologies with each other does not result in a hybrid topology"], "wrong": ["Connecting two bus topologies together always gives a hybrid topology", "It consists of only one topology type", "It uses only a single backbone cable", "It is the simplest topology to design", "It uses the same hubs as all other topologies"], "id": 74}, {"module": 1, "type": 3, "q": "Which are advantages of Hybrid topology?", "correct": ["Reliable: a fault in one part does not affect the rest of the network", "Scalable: the network can be expanded without affecting the existing network", "Flexible: it can be designed according to the organization's requirements"], "wrong": ["Simple and easy design of the architecture", "Hubs are cheaper than in other topologies", "Very low infrastructure cost", "Requires very little cabling and few devices", "Has a single point of failure in the central hub"], "id": 75}, {"module": 2, "type": 1, "q": "Computer networks that cover large distances and provide full coverage for users are called .......... networks.", "correct": ["Telecommunication"], "wrong": ["Utility", "Corporate", "Global", "Local"], "id": 76}, {"module": 2, "type": 1, "q": "The PPTP protocol is .....", "correct": ["A tunneling mechanism that enables users to connect to a corporate network through the Internet"], "wrong": ["A system that manages data when a computer fails", "A system that creates a backup copy of data on a server", "A protocol that creates the need to build infrastructure in a wide area network", "There is no correct answer"], "id": 77}, {"module": 2, "type": 1, "q": "An Internet security protocol", "correct": ["IPSec"], "wrong": ["L2TP", "Active Directory", "EAP", "HTTP"], "id": 78}, {"module": 2, "type": 1, "q": "Which protocols are used to organize corporate private networks?", "correct": ["L2TP, IPSec, EAP"], "wrong": ["IPSec, EAP2", "HTTP/FTP", "L2TP, Active Directory", "All answers are correct"], "id": 79}, {"module": 2, "type": 1, "q": "How many schemes are used by the DNS naming system?", "correct": ["2"], "wrong": ["3", "4", "5", "7"], "id": 80}, {"module": 2, "type": 1, "q": "Which resource identifier is used to define an address globally?", "correct": ["URL"], "wrong": ["HTTP", "WWW", "NNTP", "There is no correct answer"], "id": 81}, {"module": 2, "type": 1, "q": "How many parts does a URL address consist of?", "correct": ["3"], "wrong": ["2", "4", "5", "7"], "id": 82}, {"module": 2, "type": 1, "q": "Types of domains currently in use", "correct": ["All answers are correct"], "wrong": ["org", "net", "edu", "com"], "id": 83}, {"module": 2, "type": 1, "q": "Token Ring is .......", "correct": ["A network in which interconnected nodes transmit data using a token-passing mechanism, and each node has a unique address"], "wrong": ["A network architecture that provides high-speed data transmission through fiber-optic communication systems", "A widely used computer network in which resources are integrated", "An architecture that combines digital images, video and audio data within one system", "There is no correct answer"], "id": 84}, {"module": 2, "type": 1, "q": "A network architecture that provides high-speed data transmission through fiber-optic communication systems", "correct": ["FDDI"], "wrong": ["ATM", "Ethernet", "ArcNet", "All answers are correct"], "id": 85}, {"module": 2, "type": 1, "q": "Network cables are -", "correct": ["Coaxial cables consisting of two concentric electrical conductors"], "wrong": ["Switches used to connect electricity to cables", "A device that connects two local networks and transfers information between network segments", "A device that connects networks operating with different protocols", "A device that combines the functions of a bridge and a router"], "id": 86}, {"module": 2, "type": 1, "q": "A network branch is .............", "correct": ["A path connecting interconnected nodes"], "wrong": ["The distribution structure of a data transmission network", "A node located at the end of only one branch", "A node located at the end of multiple branches", "A node connected through only one path"], "id": 87}, {"module": 2, "type": 1, "q": "Network architecture means -", "correct": ["The structure and organization of a data transmission network"], "wrong": ["A path connecting interconnected nodes", "A node located at the end of only one branch", "A node located at the end of multiple branches", "A node connected through only one path"], "id": 88}, {"module": 2, "type": 1, "q": "Identify the most widely used network architectures", "correct": ["All answers are correct"], "wrong": ["ATM", "FDDI", "Ethernet", "ArcNet"], "id": 89}, {"module": 2, "type": 1, "q": "A network interface card is .....", "correct": ["An expansion card installed in a connector on the computer motherboard"], "wrong": ["An open standard framework for cryptographic security services using a protected IP connection", "A component that processes requests, devices and device classes connected to a bus", "A protocol that extends small network protocols", "There is no correct answer"], "id": 90}, {"module": 2, "type": 1, "q": "How many methods are there for installing a Plug and Play network interface card?", "correct": ["3"], "wrong": ["1", "2", "5", "4"], "id": 91}, {"module": 2, "type": 1, "q": "A bus driver is -", "correct": ["A driver that controls the adapter, devices and the bus"], "wrong": ["An open standard framework for cryptographic security services using a protected IP connection", "The primary driver that enables the use of an interface", "A driver that processes requests, devices and device classes connected to a bus", "A connection-oriented transport-layer protocol"], "id": 92}, {"module": 2, "type": 1, "q": "A function driver is -", "correct": ["The primary driver that enables the use of an interface"], "wrong": ["A driver that processes requests, devices and device classes connected to a bus", "A connection-oriented transport-layer protocol", "A driver that controls the adapter, devices and the bus", "An open standard framework for cryptographic security services using a protected IP connection"], "id": 93}, {"module": 2, "type": 1, "q": "Filter drivers are -", "correct": ["Drivers that process and filter requests, devices and device classes sent to and from the bus"], "wrong": ["Connection-oriented transport-layer protocols", "Drivers that control an adapter, devices and the bus", "An open standard framework for cryptographic security services using a protected IP connection", "Primary drivers that enable the use of an interface"], "id": 94}, {"module": 2, "type": 1, "q": "SPX is -", "correct": ["A connection-oriented transport-layer protocol"], "wrong": ["A protocol used in relatively small networks", "A transport-layer protocol used in Novell networks", "An open standard framework for cryptographic security services using a protected IP connection", "A protocol for small networks"], "id": 95}, {"module": 2, "type": 1, "q": "The NetBEUI protocol is used in -", "correct": ["Relatively small networks"], "wrong": ["Small-scale networks", "Wide area networks", "Large-scale networks", "Server networks"], "id": 96}, {"module": 2, "type": 1, "q": "IPSec is -", "correct": ["An open standards-based framework that provides cryptographic security services for protected IP communications"], "wrong": ["A strategic system-protection technology that does not protect Internet networks and individual systems from attackers", "A standard application included in all TCP/IP network implementations", "A program originating from Berkeley Unix and designed to operate only between Unix systems", "There is no correct answer"], "id": 97}, {"module": 2, "type": 1, "q": "IPSec performs the following functions -", "correct": ["Protects IP packets against network attacks"], "wrong": ["Protects network attacks", "Protects drivers and standard protocols", "Provides agent policy, drivers and models", "Provides models, protocols and transmitted data"], "id": 98}, {"module": 2, "type": 1, "q": "Applications that provide remote terminal access in TCP/IP networks", "correct": ["Telnet, Rlogin"], "wrong": ["TCP/IP, Telnet", "IPSec", "Berkeley Unix", "Rlogin, NetBEUI"], "id": 99}, {"module": 2, "type": 1, "q": "Drivers are -", "correct": ["Software components that enable a computer to work with a specific device"], "wrong": ["Software designed to work with specific windows on a computer", "Software designed to install new additional devices", "Software designed to display data on a computer", "There is no correct answer"], "id": 100}, {"module": 2, "type": 1, "q": "Types of disk controllers", "correct": ["SCSI, IDE"], "wrong": ["IDE, ADO", "PPPT, ARP", "SCSI, WINS", "DCC, CDDB"], "id": 101}, {"module": 2, "type": 1, "q": "Which component is used to work with newsgroups and email?", "correct": ["Outlook Express"], "wrong": ["Internet Explorer", "Integrated Drive Electronics", "Small Computer System Interface", "All answers are correct"], "id": 102}, {"module": 2, "type": 1, "q": "Name the layers of the OSI reference model", "correct": ["All answers are correct"], "wrong": ["Transport and session layers", "Network and application layers", "Data link layer", "Physical layer"], "id": 103}, {"module": 2, "type": 1, "q": "Identify the data transmission speeds of Token Ring networks", "correct": ["4 and 16 Mbps"], "wrong": ["16 Mbps", "4 Mbps", "4 and 16 Gbps", "4 and 16 Kbps"], "id": 104}, {"module": 2, "type": 1, "q": "Connecting to the Internet through Frame Relay makes it possible to save .......", "correct": ["Money"], "wrong": ["Time", "Connections", "Equipment", "Optical cables"], "id": 105}, {"module": 2, "type": 1, "q": "An advantage of Frame Relay technology is -", "correct": ["It provides an efficient and relatively inexpensive communication service"], "wrong": ["It transmits reliable documentation", "It saves money", "It operates with secure networks", "All answers are correct"], "id": 106}, {"module": 2, "type": 1, "q": "Types of data transmitted through Frame Relay channels", "correct": ["Ordinary data, fax and telephone messages"], "wrong": ["Fax messages and standard data", "Reports and financial data", "Protocols and data frames", "All answers are correct"], "id": 107}, {"module": 2, "type": 1, "q": "FDDI networks are based on the following rings", "correct": ["Two fiber-optic rings"], "wrong": ["A fiber-optic ring", "The Internet", "Network fibers", "An asynchronous frame ring"], "id": 108}, {"module": 2, "type": 1, "q": "Wireless components work .............", "correct": ["With a network"], "wrong": ["With a cable", "With a modem", "With a computer", "With additional components"], "id": 109}, {"module": 2, "type": 1, "q": "A network that combines different types of components is called a ........... network.", "correct": ["Hybrid"], "wrong": ["Non-hybrid", "Wired", "Application", "Complex"], "id": 110}, {"module": 2, "type": 1, "q": "Depending on the technology used, there are three types of wireless networks:", "correct": ["LANs, extended LANs and mobile networks"], "wrong": ["LANs, extended LANs and wireless networks", "LANs, extended LANs and non-extended LANs", "LANs, non-extended LANs and mobile networks", "There is no correct answer"], "id": 111}, {"module": 2, "type": 1, "q": "Wireless network types differ in their:", "correct": ["Transmission parameters"], "wrong": ["Parameter modification", "Parameter verification", "Parameter reception", "All answers are correct"], "id": 112}, {"module": 2, "type": 1, "q": "How many types of infrared networks are there?", "correct": ["4"], "wrong": ["7", "5", "6", "8"], "id": 113}, {"module": 2, "type": 1, "q": "In spread-spectrum radio transmission, signals are transmitted ....................", "correct": ["Over several frequencies"], "wrong": ["Using several computers", "Through wireless networks", "Using recipient addresses", "Using several procedures"], "id": 114}, {"module": 2, "type": 1, "q": "Which component makes it possible to establish communication between buildings without a cable?", "correct": ["Wireless bridge"], "wrong": ["Wireless network", "Wireless communication", "Wireless signal", "There is no correct answer"], "id": 115}, {"module": 2, "type": 1, "q": "Which networks are used as a transmission medium in wireless mobile networks?", "correct": ["Telephone networks"], "wrong": ["Mixed networks", "Wireless networks", "Additional networks", "Shared networks"], "id": 116}, {"module": 2, "type": 1, "q": "Which technology helps establish communication between buildings located within a particular area?", "correct": ["Microwave technology"], "wrong": ["Non-microwave technology", "Mobile technology", "Carrier signal", "All answers are correct"], "id": 117}, {"module": 2, "type": 1, "q": "What is used as the physical interface between a computer and the transmission medium?", "correct": ["Network interface cards"], "wrong": ["Hybrid component", "Carrier signal", "Wireless communication", "Recipient address"], "id": 118}, {"module": 2, "type": 1, "q": "Wireless network interface cards:", "correct": ["Are used together with a wireless hub"], "wrong": ["Combine network connections", "Determine the transmitted signal", "Make cable installation easier", "There is no correct answer"], "id": 119}, {"module": 2, "type": 1, "q": "In how many situations are network interface cards used?", "correct": ["2"], "wrong": ["3", "4", "5", "6"], "id": 120}, {"module": 2, "type": 1, "q": "A wireless hub performs the following function:", "correct": ["It operates as a transceiver that receives and transmits signals"], "wrong": ["It simplifies cable installation", "It operates as a transceiver that only receives signals", "It operates as a transceiver that only transmits signals", "It integrates network connections"], "id": 121}, {"module": 2, "type": 1, "q": "Which tool enables a computer to work with a particular device?", "correct": ["Drivers"], "wrong": ["Connectors", "Protocols", "Networks", "All answers are correct"], "id": 122}, {"module": 2, "type": 1, "q": "How many types of wireless networks are there according to their topology?", "correct": ["3"], "wrong": ["4", "2", "5", "6"], "id": 123}, {"module": 2, "type": 1, "q": "Wireless mobile networks are used in the following areas:", "correct": ["Cellular networks, packet radio communications and satellite stations"], "wrong": ["Telephone networks and interfaces", "Establishing a physical connection using a cable", "Generating network and electrical signals transmitted through a cable", "Providing a physical interface between a computer and the transmission medium"], "id": 124}, {"module": 2, "type": 1, "q": "A network interface card is ......", "correct": ["A device that enables a computer to work with a particular device"], "wrong": ["A component of network computing equipment", "The main part of information in computer networks", "A set of procedures and rules that establishes order in certain networks", "All answers are correct"], "id": 125}, {"module": 2, "type": 1, "q": "Identify the types of network protocols", "correct": ["TCP/IP, NetBEUI, AppleTalk, DECnet"], "wrong": ["Microsoft Exchange, Lotus Notes, Novell GroupWise", "Header, data and trailer", "Small Computer System Interface, Integrated Drive Electronics", "LANs, extended LANs and mobile networks"], "id": 126}, {"module": 2, "type": 1, "q": "What is the data transmission rate of FDDI technology?", "correct": ["100 Mbps"], "wrong": ["10 Mbps", "5 Mbps", "190 Mbps", "50 Mbps"], "id": 127}, {"module": 2, "type": 1, "q": "In how many situations are network interface cards used?", "correct": ["2"], "wrong": ["3", "4", "5", "6"], "id": 128}, {"module": 2, "type": 2, "q": "Which statements about ATM (Asynchronous Transfer Mode) technology are correct?", "correct": ["It uses connection-oriented cell switching", "It uses fixed-length 53-byte cells"], "wrong": ["It uses variable-length frames", "It works without establishing a connection, in a datagram manner", "It carries only data and does not support voice or video", "It is an optical standard used only in North America"], "id": 129}, {"module": 2, "type": 2, "q": "Which statements about SONET (Synchronous Optical Network) are correct?", "correct": ["It is the North American optical transport standard", "It uses synchronized frames (for example, STS-1)"], "wrong": ["It is the international counterpart of SDH", "It uses STM frames (for example, STM-1)", "It switches fixed-length 53-byte cells", "It is designed for connectionless switching of IP packets"], "id": 130}, {"module": 2, "type": 2, "q": "Which statements about SDH (Synchronous Digital Hierarchy) are correct?", "correct": ["It is the international counterpart of SONET", "It uses standardized STM frames (for example, STM-1)"], "wrong": ["It is a standard used only in North America", "It uses STS-1 frames", "It switches information in 53-byte cells", "It does not support multiplexing or network management"], "id": 131}, {"module": 2, "type": 2, "q": "Which names are given as examples of frames in SONET and SDH technologies?", "correct": ["STS-1", "STM-1"], "wrong": ["BSSID", "SSID", "DSCP", "TTL"], "id": 132}, {"module": 2, "type": 2, "q": "Which statements about a WLAN (Wireless Local Area Network) are correct?", "correct": ["It connects devices using radio waves instead of physical Ethernet cables", "It usually follows the IEEE 802.11 (Wi-Fi) family of standards"], "wrong": ["Devices connect only through Ethernet cables", "It is usually based on the IEEE 802.3 family of standards", "It is used only in homes, not in organizations", "Users cannot move within the coverage area"], "id": 133}, {"module": 2, "type": 2, "q": "Which of the following are main components of a WLAN?", "correct": ["Access Point (AP)", "Distribution system"], "wrong": ["ATM cell", "IHL field", "STM-1 frame", "Class D address"], "id": 134}, {"module": 2, "type": 2, "q": "Which statements about the WLAN infrastructure mode are correct?", "correct": ["Devices communicate through an Access Point", "The AP coordinates wireless access and may connect clients to a wired LAN or the Internet"], "wrong": ["Devices communicate directly with one another without an AP", "It is intended only for temporary small peer-to-peer connections", "It is rarely used in modern WLAN deployments", "No central Access Point is required"], "id": 135}, {"module": 2, "type": 2, "q": "Which statements about the WLAN ad hoc mode are correct?", "correct": ["Devices communicate directly with one another", "No central Access Point is required"], "wrong": ["All devices communicate through an Access Point", "It is the standard choice for modern WLAN deployments", "The Access Point coordinates wireless access", "It is the most common mode in managed networks"], "id": 136}, {"module": 2, "type": 2, "q": "Which statements about a BSS (Basic Service Set) are correct?", "correct": ["It represents one basic wireless cell", "In infrastructure mode, it is organized around one Access Point and identified by a BSSID"], "wrong": ["It represents two or more BSSs connected through a distribution system", "It is a structure with the same SSID that lets users move between several cells", "It represents only a wireless mesh node", "It is the name of a wired backbone network"], "id": 137}, {"module": 2, "type": 2, "q": "Which of the following are WLAN security measures?", "correct": ["Using WPA3 where supported, otherwise WPA2-AES", "Setting up a separate guest network for visitors and untrusted devices"], "wrong": ["Leaving the default administrator username and password unchanged", "Leaving outdated security modes enabled", "Not updating the Access Point firmware", "Giving all users, including guests, one shared network"], "id": 138}, {"module": 2, "type": 2, "q": "Which statements about the IP protocol are correct?", "correct": ["It works without establishing a connection in advance; each packet is processed independently", "It follows the best effort principle, meaning it does not guarantee delivery"], "wrong": ["It guarantees that packets keep their order", "It retransmits lost data by itself", "It is a transport-layer protocol that provides reliable delivery", "Every packet necessarily travels along the same route"], "id": 139}, {"module": 2, "type": 2, "q": "Which statements about the length of IPv4 and IPv6 addresses are correct?", "correct": ["An IPv4 address is 32 bits long", "An IPv6 address is 128 bits long"], "wrong": ["An IPv4 address is 128 bits long", "An IPv6 address is 32 bits long", "The IPv6 address space is 2³² addresses", "The IPv4 address space is 2¹²⁸ addresses"], "id": 140}, {"module": 2, "type": 2, "q": "Which pairs of Protocol field values and protocols in the IPv4 header are correct?", "correct": ["6 — TCP", "17 — UDP"], "wrong": ["1 — TCP", "6 — ICMP", "17 — ICMP", "1 — UDP"], "id": 141}, {"module": 2, "type": 2, "q": "Which statements about the TTL field in the IPv4 header are correct?", "correct": ["It prevents a packet from circulating endlessly in a routing loop", "Each router decreases it by at least one when forwarding the packet"], "wrong": ["Each router increases it by one", "When it reaches zero, the packet is retransmitted", "It specifies the TCP or UDP port number", "It stores only the header checksum"], "id": 142}, {"module": 2, "type": 2, "q": "What happens if a packet is larger than the MTU and the DF (Don't Fragment) flag is set?", "correct": ["The packet is discarded", "An ICMP message is usually sent to the sender"], "wrong": ["The packet is automatically split into fragments and forwarded", "Each intermediate router reassembles the fragments", "The packet's TTL value is set to zero", "The DF flag guarantees delivery of the packet"], "id": 143}, {"module": 2, "type": 2, "q": "Select the pairs in which the address and its historical class match correctly.", "correct": ["150.10.5.1 — Class B", "230.5.5.5 — Class D"], "wrong": ["10.20.30.40 — Class B", "200.1.1.10 — Class D", "150.10.5.1 — Class C", "230.5.5.5 — Class E"], "id": 144}, {"module": 2, "type": 2, "q": "Which parameters are correctly determined for the address 192.168.5.25/24?", "correct": ["Network address — 192.168.5.0", "Broadcast address — 192.168.5.255"], "wrong": ["Network address — 192.168.5.25", "Mask — 255.255.0.0", "Broadcast address — 192.168.5.254", "Host range — 192.168.5.0–192.168.5.255"], "id": 145}, {"module": 2, "type": 2, "q": "Which of the following addresses are private?", "correct": ["10.5.1.2", "172.20.1.1"], "wrong": ["172.40.1.1", "172.32.0.5", "192.169.7.8", "169.254.3.4"], "id": 146}, {"module": 2, "type": 2, "q": "Which special addresses and their meanings are matched correctly?", "correct": ["127.0.0.1 — a commonly used localhost address", "169.254.0.0/16 — link-local addresses"], "wrong": ["255.255.255.255 — loopback address", "0.0.0.0/0 — link-local range", "10.0.0.0/8 — public range routed on the Internet", "127.0.0.0/8 — multicast range"], "id": 147}, {"module": 2, "type": 2, "q": "Which statements about a subnet with the /27 prefix are correct?", "correct": ["The host part is 5 bits", "The number of usable host addresses is 2⁵ − 2 = 30"], "wrong": ["The number of usable host addresses is 32", "The number of usable host addresses is 62", "The host part is 6 bits", "The mask is 255.255.255.192"], "id": 148}, {"module": 2, "type": 3, "q": "Which features does ATM technology have?", "correct": ["Connection-oriented cell switching", "Fixed-length 53-byte cells", "Transport of voice, video and data with QoS support"], "wrong": ["It uses variable-length packets", "It works without establishing a connection", "It is intended only for voice traffic", "It does not provide QoS support", "It is an international standard that uses STM frames"], "id": 149}, {"module": 2, "type": 3, "q": "Which statements about SONET and SDH technologies are correct?", "correct": ["They organize and transport digital signals over optical networks", "They use standardized frames (STS-1 and STM-1)", "SONET supports resilient, high-capacity fiber networks, while SDH enables multiplexing and network management"], "wrong": ["They switch information in 53-byte cells", "They are designed to carry connectionless IP packets", "SONET is the international standard, while SDH is the North American standard", "They work only over wireless radio channels", "They belong to the IEEE 802.11 family of standards"], "id": 150}, {"module": 2, "type": 3, "q": "Which expansions of the abbreviations are correct?", "correct": ["ATM — Asynchronous Transfer Mode", "SONET — Synchronous Optical Network", "SDH — Synchronous Digital Hierarchy"], "wrong": ["ATM — Automatic Transfer Mode", "SONET — Standard Optical Network", "SDH — Secure Digital Hierarchy", "SDH — Synchronous Data Highway", "ATM — Advanced Transport Method"], "id": 151}, {"module": 2, "type": 3, "q": "Which statements about the roles of ATM and SONET/SDH are correct?", "correct": ["ATM switches information in cells", "SONET and SDH organize and transport digital signals over optical networks", "SDH is the international counterpart of SONET"], "wrong": ["SONET switches information in 53-byte cells", "ATM is a technology that uses STM-1 frames", "SDH is used only in North America", "ATM works without a connection", "SONET is used in Wi-Fi networks"], "id": 152}, {"module": 2, "type": 3, "q": "Which of the following are advantages of WLAN?", "correct": ["Mobility and user convenience", "Fast deployment with less cabling", "Flexible expansion"], "wrong": ["There is no effect from radio interference and obstacles", "Shared airtime does not reduce throughput", "Coverage has no physical limits", "No special security configuration is required", "A device must be connected with an Ethernet cable"], "id": 153}, {"module": 2, "type": 3, "q": "Which of the following can be a wireless client (a device with a Wi-Fi adapter)?", "correct": ["Laptop", "Smartphone", "Printer"], "wrong": ["Access Point", "Distribution system", "BSSID", "SSID", "ESS"], "id": 154}, {"module": 2, "type": 3, "q": "Which statements about an ESS (Extended Service Set) are correct?", "correct": ["It consists of two or more infrastructure BSSs connected through a distribution system", "The cells can share the same network name (SSID)", "It allows users to move from one AP coverage area to another"], "wrong": ["It represents only one wireless cell around a single Access Point", "It works only in ad hoc mode", "It does not allow users to move between cells", "It does not use Access Points at all", "It is the same concept as a BSS"], "id": 155}, {"module": 2, "type": 3, "q": "Which common WLAN topologies are covered in the lecture?", "correct": ["Star / Infrastructure", "Ad hoc / peer-to-peer", "Wireless mesh"], "wrong": ["Bus", "Ring", "Tree", "Only point-to-point cable connection", "Ethernet hub-based topology"], "id": 156}, {"module": 2, "type": 3, "q": "Which design considerations should be taken into account when choosing a WLAN topology?", "correct": ["Coverage", "Capacity, i.e. the number of users and expected traffic", "Security"], "wrong": ["The length of an ATM cell", "The TTL value", "The historical class of an IP address", "The type of an STM frame", "The value of the Fragment Offset field"], "id": 157}, {"module": 2, "type": 3, "q": "Which statements about the wireless mesh topology are correct?", "correct": ["Nodes relay traffic for one another", "It can extend coverage", "It can provide alternative paths but requires careful planning"], "wrong": ["All clients connect to one central Access Point", "Devices communicate only directly, without any AP", "It requires no planning at all", "It works only between two devices", "It is recommended as the easiest topology to manage in homes and offices"], "id": 158}, {"module": 2, "type": 3, "q": "Which of the following are main functions of the IP protocol?", "correct": ["Specifying sender and receiver addresses", "Transferring packets between networks", "Supporting fragmentation in IPv4"], "wrong": ["Guaranteeing delivery of every packet", "Preserving packet order", "Retransmitting lost data", "Establishing a connection in advance", "Processing TCP and UDP port numbers"], "id": 159}, {"module": 2, "type": 3, "q": "Which IPv4 header fields and their sizes are matched correctly?", "correct": ["Version — 4 bits", "TTL — 8 bits", "Source Address — 32 bits"], "wrong": ["Total Length — 8 bits", "Fragment Offset — 16 bits", "Flags — 4 bits", "Header Checksum — 32 bits", "IHL — 8 bits"], "id": 160}, {"module": 2, "type": 3, "q": "Which statements about the structure of an IPv4 packet are correct?", "correct": ["The minimum header size is 20 bytes and the maximum is 60 bytes", "The total packet length can reach 65,535 bytes", "The Header Checksum covers only the header"], "wrong": ["The minimum header size is 40 bytes", "The total packet length is limited to 1500 bytes", "The Header Checksum covers the whole packet, including data", "The header length is given in the IHL field in bytes", "The Options field can be up to 100 bytes"], "id": 161}, {"module": 2, "type": 3, "q": "Which statements about the Protocol field and ports are correct?", "correct": ["The Protocol field identifies the protocol that handles the data", "Ports are located in TCP or UDP headers", "1 — ICMP, 6 — TCP, 17 — UDP"], "wrong": ["The protocol number and the port number are the same thing", "Ports are located in the IP header", "6 — UDP, 17 — TCP", "The Protocol field is 32 bits long", "1 — TCP"], "id": 162}, {"module": 2, "type": 3, "q": "Which statements about MTU and fragmentation are correct?", "correct": ["MTU is the maximum size of an IP packet that can be sent over a link without fragmentation", "For ordinary Ethernet, the MTU is often 1500 bytes", "Fragments are reassembled by the final recipient"], "wrong": ["Each intermediate router reassembles the fragments", "If the DF flag is set, the packet is always fragmented", "MTU is the minimum header size", "The Fragment Offset field indicates the port of the receiving device", "IPv4 does not support fragmentation at all"], "id": 163}, {"module": 2, "type": 3, "q": "Which statements about the relationship between an IP address, a mask and a network address are correct?", "correct": ["In a mask, the ones of the network part come first, followed by the zeros of the host part", "The network address is calculated with a bitwise AND between the IP address and the mask", "In 192.168.1.10/24, 24 bits belong to the network and the remaining 8 bits to the host"], "wrong": ["The network address is calculated with a bitwise OR between the IP address and the mask", "In 192.168.1.10/24, 8 bits belong to the network and the remaining 24 bits to the host", "In a mask, the zeros come first, followed by the ones", "The broadcast address is the first address of a subnet", "The network address is always assigned to a host"], "id": 164}, {"module": 2, "type": 3, "q": "Which statements about historical IPv4 classes are correct?", "correct": ["Class A — first octet 1–126, default mask /8", "Class B — first octet 128–191, default mask /16", "Class D — first octet 224–239, used for multicast"], "wrong": ["Class C — first octet 128–191, default mask /16", "Class A — first octet 192–223, default mask /24", "Class E is used for multicast", "Class D — first octet 240–255, reserved", "Class B — first octet 1–126"], "id": 165}, {"module": 2, "type": 3, "q": "Which numbers of usable host addresses are matched correctly?", "correct": ["Class A — 16,777,214", "Class B — 65,534", "Class C — 254"], "wrong": ["Class A — 65,534", "Class B — 254", "Class C — 256", "Class B — 65,536", "Class A — 16,777,216"], "id": 166}, {"module": 2, "type": 3, "q": "Which of the following ranges are private addresses?", "correct": ["10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"], "wrong": ["172.0.0.0/8", "169.254.0.0/16", "127.0.0.0/8", "192.0.0.0/8", "224.0.0.0/4"], "id": 167}, {"module": 2, "type": 3, "q": "Which parameters are correct for the address 192.168.10.70/26?", "correct": ["It belongs to the subnet 192.168.10.64/26", "The broadcast address is 192.168.10.127", "The range of usable hosts is 192.168.10.65–192.168.10.126"], "wrong": ["The network address is 192.168.10.70", "The broadcast address is 192.168.10.255", "The mask is 255.255.255.128", "The subnet step is 32", "It belongs to the subnet 192.168.10.0/26"], "id": 168}];
+
+    const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
+    const STORAGE_KEYS = {
+      BOOKMARKS: 'cn_m1m2_bookmarks_v1',
+      MISTAKES: 'cn_m1m2_mistakes_v1'
+    };
+
+    // =========================================================================
+    // 2. UTILITY FUNCTIONS
+    // =========================================================================
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function prepareQuestion(raw, shuffleOptions = true) {
+      const all = [
+        ...raw.correct.map(text => ({ text, isCorrect: true })),
+        ...raw.wrong.map(text => ({ text, isCorrect: false }))
+      ];
+      return {
+        id: raw.id,
+        module: raw.module,
+        type: raw.type,
+        q: raw.q,
+        options: shuffleOptions ? shuffleArray(all) : all
+      };
+    }
+
+    function isSelectionExactCorrect(item, selectedIndices) {
+      if (!selectedIndices || selectedIndices.length === 0) return false;
+      const correctIndices = item.options
+        .map((opt, idx) => (opt.isCorrect ? idx : -1))
+        .filter(idx => idx !== -1);
+      if (selectedIndices.length !== correctIndices.length) return false;
+      return correctIndices.every(idx => selectedIndices.includes(idx));
+    }
+
+    function renderModuleBadge(mod) {
+      if (mod === 1) {
+        return `<span class="inline-flex items-center px-2 py-1 rounded-lg text-xs font-bold bg-gray-100 text-[#111827] border border-[#E5E7EB]">1-модуль</span>`;
+      }
+      return `<span class="inline-flex items-center px-2 py-1 rounded-lg text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">2-модуль</span>`;
+    }
+
+    function renderTypeBadge(type) {
+      if (type === 1) {
+        return `<span class="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-bold bg-blue-50 text-[#2563EB] border border-blue-200">1 дұрыс жауап</span>`;
+      }
+      if (type === 2) {
+        return `<span class="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">2 дұрыс жауапты таңдаңыз</span>`;
+      }
+      return `<span class="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-bold bg-[#FFFBEB] text-[#D97706] border border-amber-200">3 дұрыс жауапты таңдаңыз</span>`;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function formatTime(totalSeconds) {
+      const mins = Math.floor(totalSeconds / 60);
+      const secs = totalSeconds % 60;
+      return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+    }
+
+    function loadStorage(key, fallback) {
+      try {
+        const val = localStorage.getItem(key);
+        return val ? JSON.parse(val) : fallback;
+      } catch {
+        return fallback;
+      }
+    }
+
+    function saveStorage(key, value) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+      } catch (e) {
+        console.warn('localStorage error:', e);
+      }
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastText').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2200);
+    }
+
+    function showModal({ title, message, confirmText = 'Растау', onConfirm }) {
+      const overlay = document.getElementById('modalOverlay');
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalMessage').textContent = message;
+      const confirmBtn = document.getElementById('modalConfirmBtn');
+      const cancelBtn = document.getElementById('modalCancelBtn');
+      confirmBtn.textContent = confirmText;
+
+      const close = () => {
+        overlay.classList.add('hidden');
+        overlay.classList.remove('flex');
+      };
+
+      confirmBtn.onclick = () => {
+        close();
+        if (onConfirm) onConfirm();
+      };
+      cancelBtn.onclick = close;
+      overlay.onclick = (e) => {
+        if (e.target === overlay) close();
+      };
+
+      overlay.classList.remove('hidden');
+      overlay.classList.add('flex');
+    }
+
+    // =========================================================================
+    // 3. APPLICATION STATE
+    // =========================================================================
+    const state = {
+      activeTab: 'practice',
+      bookmarks: new Set(loadStorage(STORAGE_KEYS.BOOKMARKS, [])),
+      savedMistakes: new Set(loadStorage(STORAGE_KEYS.MISTAKES, [])),
+
+      practice: {
+        moduleFilter: 'all', // 'all' | '1' | '2'
+        filter: 'all',       // 'all' | 'multi' | 'type1' | 'type2' | 'type3' | 'bookmarks'
+        shuffleQuestions: false,
+        shuffleVariants: true,
+        queue: [],
+        currentIndex: 0,
+        selections: {},
+        checked: {},
+        showGrid: true
+      },
+
+      exam: {
+        phase: 'setup',
+        moduleFilter: 'all', // 'all' | '1' | '2'
+        pool: 'all',         // 'all' | 'multi' | 'type1' | 'mixed'
+        count: 30,
+        minutes: 40,
+        queue: [],
+        currentIndex: 0,
+        selections: {},
+        showGrid: true,
+        startTime: null,
+        elapsedSeconds: 0,
+        remainingSeconds: 0,
+        timerId: null,
+        reviewFilter: 'all',
+        lastMissedIds: []
+      },
+
+      mistakes: {
+        sourceLabel: 'Барлық сақталған қателер',
+        queue: [],
+        selected: [],
+        checked: false,
+        totalStarted: 0,
+        resolvedCount: 0,
+        isExamDrill: false
+      },
+
+      bank: {
+        moduleFilter: 'all', // 'all' | '1' | '2'
+        search: '',
+        filter: 'all',
+        hideAnswers: false,
+        revealedIds: new Set()
+      }
+    };
+
+    // =========================================================================
+    // 4. BOOKMARKS & MISTAKES PERSISTENCE
+    // =========================================================================
+    function persistMistakes() {
+      saveStorage(STORAGE_KEYS.MISTAKES, Array.from(state.savedMistakes));
+      updateMistakesBadge();
+    }
+
+    function addMistakeId(id) {
+      state.savedMistakes.add(id);
+      persistMistakes();
+    }
+
+    function removeMistakeId(id) {
+      state.savedMistakes.delete(id);
+      persistMistakes();
+    }
+
+    function updateMistakesBadge() {
+      const badge = document.getElementById('mistakesNavBadge');
+      const count = state.savedMistakes.size;
+      if (count > 0) {
+        badge.textContent = count;
+        badge.classList.remove('hidden');
+      } else {
+        badge.classList.add('hidden');
+      }
+    }
+
+    function toggleBookmark(id) {
+      if (state.bookmarks.has(id)) {
+        state.bookmarks.delete(id);
+        showToast('Қиын сұрақтардан алынды');
+      } else {
+        state.bookmarks.add(id);
+        showToast('Қиын сұрақтарға сақталды ★');
+      }
+      saveStorage(STORAGE_KEYS.BOOKMARKS, Array.from(state.bookmarks));
+      render();
+    }
+
+    // =========================================================================
+    // 5. FILTERING HELPERS
+    // =========================================================================
+    function getByModule(modFilter) {
+      if (modFilter === '1') return RAW_QUESTIONS.filter(q => q.module === 1);
+      if (modFilter === '2') return RAW_QUESTIONS.filter(q => q.module === 2);
+      return [...RAW_QUESTIONS];
+    }
+
+    function getFilteredRawQuestions(filterKey, modFilter = 'all') {
+      const base = getByModule(modFilter);
+      if (filterKey === 'multi') return base.filter(q => q.type === 2 || q.type === 3);
+      if (filterKey === 'type1') return base.filter(q => q.type === 1);
+      if (filterKey === 'type2') return base.filter(q => q.type === 2);
+      if (filterKey === 'type3') return base.filter(q => q.type === 3);
+      if (filterKey === 'bookmarks') return base.filter(q => state.bookmarks.has(q.id));
+      return base;
+    }
+
+    // =========================================================================
+    // 6. PRACTICE MODE ("ДАЙЫНДЫҚ")
+    // =========================================================================
+    function initPractice() {
+      const p = state.practice;
+      const source = getFilteredRawQuestions(p.filter, p.moduleFilter);
+      const list = p.shuffleQuestions ? shuffleArray(source) : source;
+      p.queue = list.map(q => prepareQuestion(q, p.shuffleVariants));
+      p.currentIndex = 0;
+      p.selections = {};
+      p.checked = {};
+    }
+
+    function handlePracticeOptionClick(optIdx) {
+      const p = state.practice;
+      if (p.checked[p.currentIndex]) return;
+      const item = p.queue[p.currentIndex];
+      if (!item) return;
+
+      if (item.type === 1) {
+        p.selections[p.currentIndex] = [optIdx];
+        p.checked[p.currentIndex] = true;
+        if (!isSelectionExactCorrect(item, [optIdx])) {
+          addMistakeId(item.id);
+        }
+        render();
+      } else {
+        const curr = p.selections[p.currentIndex] ? [...p.selections[p.currentIndex]] : [];
+        const pos = curr.indexOf(optIdx);
+        if (pos >= 0) curr.splice(pos, 1);
+        else curr.push(optIdx);
+        p.selections[p.currentIndex] = curr;
+        render();
+      }
+    }
+
+    function checkPracticeMultiAnswer() {
+      const p = state.practice;
+      if (p.checked[p.currentIndex]) return;
+      const item = p.queue[p.currentIndex];
+      const sel = p.selections[p.currentIndex] || [];
+      if (sel.length === 0) {
+        showToast('Алдымен жауап нұсқаларын таңдаңыз');
+        return;
+      }
+      p.checked[p.currentIndex] = true;
+      if (!isSelectionExactCorrect(item, sel)) {
+        addMistakeId(item.id);
+      }
+      render();
+    }
+
+    function renderPractice() {
+      const p = state.practice;
+      const modBase = getByModule(p.moduleFilter);
+      const cAll = modBase.length;
+      const cMulti = modBase.filter(q => q.type > 1).length;
+      const c1 = modBase.filter(q => q.type === 1).length;
+      const c2 = modBase.filter(q => q.type === 2).length;
+      const c3 = modBase.filter(q => q.type === 3).length;
+      const cBm = modBase.filter(q => state.bookmarks.has(q.id)).length;
+
+      const modTabs = [
+        { key: 'all', label: 'Барлық модуль (168)' },
+        { key: '1', label: '1-модуль (75)' },
+        { key: '2', label: '2-модуль (93)' }
+      ];
+
+      const filters = [
+        { key: 'all', label: `Барлығы (${cAll})` },
+        { key: 'multi', label: `Тек 2–3 жауапты (${cMulti})` },
+        { key: 'type1', label: `1 жауапты (${c1})` },
+        { key: 'type2', label: `2 жауапты (${c2})` },
+        { key: 'type3', label: `3 жауапты (${c3})` },
+        { key: 'bookmarks', label: `Қиын сұрақтар ★ (${cBm})` }
+      ];
+
+      const checkedCount = Object.keys(p.checked).length;
+      const progressPct = p.queue.length ? Math.round((checkedCount / p.queue.length) * 100) : 0;
+
+      return `
+        <div class="space-y-5">
+          <!-- Filter & Controls Card -->
+          <div class="bg-white border border-[#E5E7EB] rounded-2xl p-4 sm:p-5 space-y-4">
+            <!-- Module Selector -->
+            <div class="flex flex-wrap gap-2 pb-3 border-b border-[#E5E7EB]">
+              ${modTabs.map(m => `
+                <button type="button" onclick="setPracticeModule('${m.key}')"
+                  class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold border transition-colors ${p.moduleFilter === m.key
+                    ? 'bg-[#111827] text-white border-[#111827]'
+                    : 'bg-white text-[#4B5563] border-[#E5E7EB] hover:bg-gray-50 hover:text-[#111827]'}">
+                  ${m.label}
+                </button>
+              `).join('')}
+            </div>
+
+            <!-- Type Selector -->
+            <div class="flex flex-wrap gap-2">
+              ${filters.map(f => `
+                <button type="button" onclick="setPracticeFilter('${f.key}')"
+                  class="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-semibold border transition-colors ${p.filter === f.key
+                    ? 'bg-[#2563EB] text-white border-[#2563EB]'
+                    : 'bg-white text-[#4B5563] border-[#E5E7EB] hover:bg-gray-50 hover:text-[#111827]'}">
+                  ${f.label}
+                </button>
+              `).join('')}
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-[#E5E7EB]">
+              <div class="flex flex-wrap items-center gap-4">
+                <label class="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-[#111827] cursor-pointer">
+                  <input type="checkbox" ${p.shuffleQuestions ? 'checked' : ''} onchange="togglePracticeShuffleQ(this.checked)"
+                    class="w-4 h-4 rounded border-[#E5E7EB] text-[#2563EB] focus:ring-[#2563EB]" />
+                  <span>Сұрақтарды араластыру</span>
+                </label>
+                <label class="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-[#111827] cursor-pointer">
+                  <input type="checkbox" ${p.shuffleVariants ? 'checked' : ''} onchange="togglePracticeShuffleV(this.checked)"
+                    class="w-4 h-4 rounded border-[#E5E7EB] text-[#2563EB] focus:ring-[#2563EB]" />
+                  <span>Нұсқаларды араластыру</span>
+                </label>
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" onclick="togglePracticeGrid()"
+                  class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-[#E5E7EB] text-[#111827] hover:bg-gray-50 transition-colors">
+                  ${p.showGrid ? 'Навигаторды жасыру' : 'Навигатор'}
+                </button>
+                <button type="button" onclick="initPractice(); render();"
+                  class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-[#E5E7EB] text-[#111827] hover:bg-gray-50 transition-colors">
+                  Қайта бастау
+                </button>
+              </div>
+            </div>
+
+            ${p.queue.length > 0 ? `
+              <div>
+                <div class="flex items-center justify-between text-xs text-[#4B5563] mb-1.5">
+                  <span>Сұрақ ${p.currentIndex + 1} / ${p.queue.length}</span>
+                  <span>Тексерілді: ${checkedCount} (${progressPct}%)</span>
+                </div>
+                <div class="h-1.5 w-full bg-[#E5E7EB] rounded-full overflow-hidden">
+                  <div class="h-full bg-[#2563EB] rounded-full transition-all duration-200" style="width: ${progressPct}%"></div>
+                </div>
+              </div>
+            ` : ''}
+          </div>
+
+          ${p.queue.length === 0 ? `
+            <div class="bg-white border border-[#E5E7EB] rounded-2xl p-10 text-center">
+              <p class="text-sm text-[#4B5563] mb-4">Бұл бөлімде сұрақтар жоқ. Қиын сұрақтарды ★ белгісімен сақтаңыз.</p>
+              <button type="button" onclick="setPracticeFilter('all')"
+                class="px-4 py-2 rounded-xl text-sm font-semibold text-white bg-[#2563EB] hover:bg-blue-700">
+                Барлық сұрақтарға оралу
+              </button>
+            </div>
+          ` : `
+            ${renderPracticeCard()}
+            ${p.showGrid ? renderPracticeNavigator() : ''}
+          `}
+        </div>
+      `;
+    }
+
+    function renderPracticeCard() {
+      const p = state.practice;
+      const item = p.queue[p.currentIndex];
+      const selected = p.selections[p.currentIndex] || [];
+      const isChecked = !!p.checked[p.currentIndex];
+      const isCorrect = isChecked && isSelectionExactCorrect(item, selected);
+      const isBookmarked = state.bookmarks.has(item.id);
+
+      return `
+        <div class="bg-white border border-[#E5E7EB] rounded-2xl p-5 sm:p-7 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xs font-bold text-[#4B5563]">#${item.id}</span>
+              ${renderModuleBadge(item.module)}
+              ${renderTypeBadge(item.type)}
+            </div>
+            <button type="button" onclick="toggleBookmark(${item.id})"
+              class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors ${isBookmarked
+                ? 'border-[#D97706] bg-[#FFFBEB] text-[#D97706]'
+                : 'border-[#E5E7EB] bg-white text-[#4B5563] hover:bg-gray-50'}">
+              ${isBookmarked ? '★ Қиын сұрақта' : '☆ Қиын сұраққа қосу'}
+            </button>
+          </div>
+
+          <h2 class="text-base sm:text-lg font-bold text-[#111827] leading-snug mb-5">
+            ${escapeHtml(item.q)}
+          </h2>
+
+          ${item.type > 1 && !isChecked ? `
+            <div class="mb-3 text-xs font-semibold text-[#4B5563]">
+              Таңдалды: <span class="${selected.length === item.type ? 'text-[#16A34A]' : 'text-[#2563EB]'} font-bold">${selected.length} / ${item.type}</span>
+            </div>
+          ` : ''}
+
+          <div class="space-y-2.5">
+            ${item.options.map((opt, idx) => renderOptionButton({
+              opt,
+              idx,
+              type: item.type,
+              isSelected: selected.includes(idx),
+              isChecked,
+              onClickAttr: `handlePracticeOptionClick(${idx})`
+            })).join('')}
+          </div>
+
+          ${item.type > 1 && !isChecked ? `
+            <div class="mt-5">
+              <button type="button" onclick="checkPracticeMultiAnswer()"
+                class="w-full sm:w-auto px-6 py-2.5 rounded-xl text-sm font-bold text-white bg-[#2563EB] hover:bg-blue-700 transition-colors">
+                Жауапты тексеру
+              </button>
+            </div>
+          ` : ''}
+
+          ${isChecked ? `
+            <div class="mt-5 p-3.5 rounded-xl border text-sm font-semibold flex flex-wrap items-center justify-between gap-2 ${isCorrect
+              ? 'bg-[#F0FDF4] border-[#16A34A]/40 text-[#16A34A]'
+              : 'bg-[#FEF2F2] border-[#DC2626]/40 text-[#DC2626]'}">
+              <span>${isCorrect ? '✓ Барлық дұрыс жауаптар дәл таңдалды!' : '✕ Қате. Дұрыс жауаптар жасыл түспен белгіленді.'}</span>
+              ${!isCorrect ? '<span class="text-xs px-2.5 py-1 rounded-full bg-white border border-[#DC2626]/30 text-[#DC2626]">Қатемен жұмысқа қосылды</span>' : ''}
+            </div>
+          ` : ''}
+
+          <div class="mt-6 pt-5 border-t border-[#E5E7EB] flex items-center justify-between gap-3">
+            <button type="button" onclick="practicePrev()" ${p.currentIndex === 0 ? 'disabled' : ''}
+              class="px-4 py-2.5 rounded-xl text-sm font-semibold border border-[#E5E7EB] bg-white text-[#111827] hover:bg-gray-50 disabled:opacity-40 disabled:cursor-not-allowed transition-colors">
+              ← Артқа
+            </button>
+            <button type="button" onclick="practiceNext()" ${p.currentIndex === p.queue.length - 1 ? 'disabled' : ''}
+              class="px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-[#2563EB] hover:bg-blue-700 disabled:opacity-40 disabled:cursor-not-allowed transition-colors">
+              Келесі →
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderOptionButton({ opt, idx, type, isSelected, isChecked, onClickAttr }) {
+      let btnCls = 'border-[#E5E7EB] bg-white hover:bg-gray-50';
+      let indicator = '';
+      let rightLabel = '';
+
+      if (!isChecked) {
+        if (isSelected) {
+          btnCls = 'border-[#2563EB] bg-blue-50/40 ring-1 ring-[#2563EB]';
+        }
+        if (type === 1) {
+          indicator = `<span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold shrink-0 border ${isSelected ? 'bg-[#2563EB] text-white border-[#2563EB]' : 'bg-white text-[#4B5563] border-[#E5E7EB]'}">${LETTERS[idx]}</span>`;
+        } else {
+          indicator = `<span class="w-6 h-6 rounded-md flex items-center justify-center text-xs font-bold shrink-0 border ${isSelected ? 'bg-[#2563EB] text-white border-[#2563EB]' : 'bg-white text-transparent border-gray-300'}">✓</span>`;
+        }
+      } else {
+        if (opt.isCorrect && isSelected) {
+          btnCls = 'border-[#16A34A] bg-[#F0FDF4] ring-1 ring-[#16A34A]';
+          indicator = `<span class="w-6 h-6 rounded-md flex items-center justify-center text-xs font-bold shrink-0 bg-[#16A34A] text-white">✓</span>`;
+        } else if (!opt.isCorrect && isSelected) {
+          btnCls = 'border-[#DC2626] bg-[#FEF2F2] ring-1 ring-[#DC2626]';
+          indicator = `<span class="w-6 h-6 rounded-md flex items-center justify-center text-xs font-bold shrink-0 bg-[#DC2626] text-white">✕</span>`;
+        } else if (opt.isCorrect && !isSelected) {
+          btnCls = 'border-2 border-[#16A34A] bg-white';
+          indicator = `<span class="w-6 h-6 rounded-md flex items-center justify-center text-xs font-bold shrink-0 border border-[#16A34A] text-[#16A34A] bg-[#F0FDF4]">✓</span>`;
+          rightLabel = `<span class="text-xs font-bold text-[#16A34A] bg-[#F0FDF4] px-2 py-0.5 rounded-md border border-[#16A34A]/30 shrink-0">Дұрыс жауап</span>`;
+        } else {
+          btnCls = 'border-[#E5E7EB] bg-white opacity-55';
+          indicator = `<span class="w-6 h-6 rounded-md flex items-center justify-center text-xs font-bold shrink-0 border border-[#E5E7EB] text-[#4B5563]">${LETTERS[idx]}</span>`;
+        }
+      }
+
+      return `
+        <button type="button" onclick="${onClickAttr}" ${isChecked ? 'disabled' : ''}
+          class="w-full text-left p-3.5 rounded-xl border transition-all flex items-center justify-between gap-3 ${btnCls}">
+          <div class="flex items-center gap-3 min-w-0">
+            ${indicator}
+            <span class="text-sm sm:text-[15px] font-medium text-[#111827] leading-snug">${escapeHtml(opt.text)}</span>
+          </div>
+          ${rightLabel}
+        </button>
+      `;
+    }
+
+    function renderPracticeNavigator() {
+      const p = state.practice;
+      return `
+        <div class="bg-white border border-[#E5E7EB] rounded-2xl p-4 sm:p-5">
+          <div class="text-xs font-bold text-[#4B5563] mb-3">Сұрақтар навигаторы</div>
+          <div class="grid grid-cols-8 sm:grid-cols-12 gap-1.5">
+            ${p.queue.map((item, idx) => {
+              const isChecked = !!p.checked[idx];
+              const isCorrect = isChecked && isSelectionExactCorrect(item, p.selections[idx] || []);
+              let cls = 'bg-white text-[#111827] border-[#E5E7EB] hover:bg-gray-50';
+              if (isChecked) {
+                cls = isCorrect
+                  ? 'bg-[#F0FDF4] text-[#16A34A] border-[#16A34A]'
+                  : 'bg-[#FEF2F2] text-[#DC2626] border-[#DC2626]';
+              }
+              if (idx === p.currentIndex) cls += ' ring-2 ring-[#2563EB] ring-offset-1';
+              return `
+                <button type="button" onclick="goToPracticeIndex(${idx})"
+                  class="h-8 rounded-lg border text-xs font-bold transition-all ${cls}">
+                  ${idx + 1}
+                </button>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function setPracticeModule(m) { state.practice.moduleFilter = m; initPractice(); render(); }
+    function setPracticeFilter(f) { state.practice.filter = f; initPractice(); render(); }
+    function togglePracticeShuffleQ(v) { state.practice.shuffleQuestions = v; initPractice(); render(); }
+    function togglePracticeShuffleV(v) { state.practice.shuffleVariants = v; initPractice(); render(); }
+    function togglePracticeGrid() { state.practice.showGrid = !state.practice.showGrid; render(); }
+    function practicePrev() { if (state.practice.currentIndex > 0) { state.practice.currentIndex--; render(); } }
+    function practiceNext() { if (state.practice.currentIndex < state.practice.queue.length - 1) { state.practice.currentIndex++; render(); } }
+    function goToPracticeIndex(i) { state.practice.currentIndex = i; render(); }
+
+    // =========================================================================
+    // 7. EXAM MODE ("ЕМТИХАН")
+    // =========================================================================
+    function buildExamQueue() {
+      const e = state.exam;
+      const modBase = getByModule(e.moduleFilter);
+      if (e.pool === 'mixed') {
+        const p1 = shuffleArray(modBase.filter(q => q.type === 1)).slice(0, 20);
+        const p2 = shuffleArray(modBase.filter(q => q.type === 2)).slice(0, 10);
+        const p3 = shuffleArray(modBase.filter(q => q.type === 3)).slice(0, 10);
+        return shuffleArray([...p1, ...p2, ...p3]).map(q => prepareQuestion(q, true));
+      }
+      const poolList = getFilteredRawQuestions(e.pool, e.moduleFilter);
+      const shuffled = shuffleArray(poolList);
+      const limit = e.count === 'all' ? shuffled.length : Math.min(e.count, shuffled.length);
+      return shuffled.slice(0, limit).map(q => prepareQuestion(q, true));
+    }
+
+    function startExam() {
+      const e = state.exam;
+      e.queue = buildExamQueue();
+      e.currentIndex = 0;
+      e.selections = {};
+      e.showGrid = true;
+      e.phase = 'running';
+      e.startTime = Date.now();
+      e.elapsedSeconds = 0;
+      e.remainingSeconds = e.minutes * 60;
+      e.reviewFilter = 'all';
+      e.lastMissedIds = [];
+
+      clearInterval(e.timerId);
+      e.timerId = setInterval(() => {
+        e.elapsedSeconds = Math.floor((Date.now() - e.startTime) / 1000);
+        if (e.minutes > 0) {
+          e.remainingSeconds = Math.max(0, e.minutes * 60 - e.elapsedSeconds);
+          const el = document.getElementById('examTimerDisplay');
+          if (el) {
+            el.textContent = formatTime(e.remainingSeconds);
+            if (e.remainingSeconds <= 60) el.classList.add('text-[#DC2626]');
+          }
+          if (e.remainingSeconds <= 0) finishExam(true);
+        }
+      }, 1000);
+
+      render();
+    }
+
+    function handleExamOptionClick(optIdx) {
+      const e = state.exam;
+      const item = e.queue[e.currentIndex];
+      if (!item) return;
+
+      if (item.type === 1) {
+        e.selections[e.currentIndex] = [optIdx];
+      } else {
+        const curr = e.selections[e.currentIndex] ? [...e.selections[e.currentIndex]] : [];
+        const pos = curr.indexOf(optIdx);
+        if (pos >= 0) curr.splice(pos, 1);
+        else curr.push(optIdx);
+        if (curr.length === 0) delete e.selections[e.currentIndex];
+        else e.selections[e.currentIndex] = curr;
+      }
+      render();
+    }
+
+    function requestFinishExam() {
+      const e = state.exam;
+      const answeredCount = Object.keys(e.selections).filter(k => (e.selections[k] || []).length > 0).length;
+      const unanswered = e.queue.length - answeredCount;
+      showModal({
+        title: 'Емтиханды аяқтау',
+        message: unanswered > 0
+          ? `Сізде жауап берілмеген ${unanswered} сұрақ қалды. Емтиханды аяқтап, нәтижені көргіңіз келе ме?`
+          : 'Барлық сұрақтарға жауап берілді. Емтиханды аяқтауды растайсыз ба?',
+        confirmText: 'Аяқтау',
+        onConfirm: () => finishExam(false)
+      });
+    }
+
+    function finishExam(autoSubmitted = false) {
+      const e = state.exam;
+      clearInterval(e.timerId);
+      e.timerId = null;
+      e.elapsedSeconds = e.startTime ? Math.floor((Date.now() - e.startTime) / 1000) : 0;
+      e.phase = 'results';
+
+      const missedIds = [];
+      e.queue.forEach((item, idx) => {
+        const sel = e.selections[idx] || [];
+        if (!isSelectionExactCorrect(item, sel)) {
+          missedIds.push(item.id);
+          state.savedMistakes.add(item.id);
+        }
+      });
+
+      e.lastMissedIds = missedIds;
+      persistMistakes();
+
+      if (autoSubmitted) showToast('Уақыт аяқталды! Емтихан автоматты түрде аяқталды.');
+      render();
+    }
+
+    function renderExam() {
+      if (state.exam.phase === 'setup') return renderExamSetup();
+      if (state.exam.phase === 'running') return renderExamRunning();
+      return renderExamResults();
+    }
+
+    function renderExamSetup() {
+      const e = state.exam;
+      const modBase = getByModule(e.moduleFilter);
+      const cAll = modBase.length;
+      const cMulti = modBase.filter(q => q.type > 1).length;
+      const c1 = modBase.filter(q => q.type === 1).length;
+
+      const modTabs = [
+        { key: 'all', label: 'Барлық модуль (168)' },
+        { key: '1', label: '1-модуль (75)' },
+        { key: '2', label: '2-модуль (93)' }
+      ];
+
+      const pools = [
+        { key: 'all', label: `Барлық сұрақтар (${cAll})` },
+        { key: 'multi', label: `Тек 2–3 жауапты (${cMulti})` },
+        { key: 'type1', label: `Тек 1 жауапты (${c1})` },
+        { key: 'mixed', label: 'Аралас емтихан (20+10+10)' }
+      ];
+
+      return `
+        <div class="bg-white border border-[#E5E7EB] rounded-2xl p-6 sm:p-8 shadow-sm">
+          <div class="mb-6">
+            <h2 class="text-xl sm:text-2xl font-bold text-[#111827]">Емтихан режимі</h2>
+            <p class="text-sm text-[#4B5563] mt-1">
+              Модульді, сұрақтар жинағын, санын және уақытты таңдап, нақты емтихан тапсырыңыз.
+            </p>
+          </div>
+
+          <!-- Module Selector -->
+          <div class="mb-6">
+            <label class="block text-sm font-semibold text-[#111827] mb-2.5">Модуль</label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              ${modTabs.map(m => `
+                <button type="button" onclick="setExamModule('${m.key}')"
+                  class="py-2.5 px-4 rounded-xl text-sm font-bold border transition-colors ${e.moduleFilter === m.key
+                    ? 'border-[#111827] bg-[#111827] text-white'
+                    : 'border-[#E5E7EB] bg-white text-[#111827] hover:bg-gray-50'}">
+                  ${m.label}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Pool Selector -->
+          <div class="mb-6">
+            <label class="block text-sm font-semibold text-[#111827] mb-2.5">Сұрақтар жинағы</label>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              ${pools.map(p => `
+                <button type="button" onclick="setExamPool('${p.key}')"
+                  class="py-3 px-4 rounded-xl text-sm font-semibold border text-left transition-colors ${e.pool === p.key
+                    ? 'border-[#2563EB] bg-[#2563EB] text-white'
+                    : 'border-[#E5E7EB] bg-white text-[#111827] hover:bg-gray-50'}">
+                  ${p.label}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Count Selector -->
+          ${e.pool !== 'mixed' ? `
+            <div class="mb-6">
+              <label class="block text-sm font-semibold text-[#111827] mb-2.5">Сұрақтар саны</label>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                ${[20, 30, 40, 'all'].map(cnt => `
+                  <button type="button" onclick="setExamCount(${cnt === 'all' ? `'all'` : cnt})"
+                    class="py-2.5 px-3 rounded-xl text-sm font-semibold border transition-colors ${e.count === cnt
+                      ? 'border-[#2563EB] bg-[#2563EB] text-white'
+                      : 'border-[#E5E7EB] bg-white text-[#111827] hover:bg-gray-50'}">
+                    ${cnt === 'all' ? 'Барлығы' : `${cnt} сұрақ`}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+          ` : `
+            <div class="mb-6 p-3.5 rounded-xl border border-[#E5E7EB] bg-white text-xs sm:text-sm text-[#4B5563]">
+              Аралас емтихан: <strong class="text-[#111827]">20</strong> бір жауапты + <strong class="text-[#111827]">10</strong> екі жауапты + <strong class="text-[#111827]">10</strong> үш жауапты = <strong class="text-[#111827]">40 сұрақ</strong>.
+            </div>
+          `}
+
+          <!-- Timer Selector -->
+          <div class="mb-7">
+            <label class="block text-sm font-semibold text-[#111827] mb-2.5">Уақыт шектеуі</label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+              ${[{ m: 20, l: '20 мин' }, { m: 40, l: '40 мин' }, { m: 60, l: '60 мин' }, { m: 0, l: 'Уақытсыз' }].map(opt => `
+                <button type="button" onclick="setExamMinutes(${opt.m})"
+                  class="py-2.5 px-3 rounded-xl text-sm font-semibold border transition-colors ${e.minutes === opt.m
+                    ? 'border-[#2563EB] bg-[#2563EB] text-white'
+                    : 'border-[#E5E7EB] bg-white text-[#111827] hover:bg-gray-50'}">
+                  ${opt.l}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <button type="button" onclick="startExam()"
+            class="w-full py-3.5 px-6 rounded-xl text-base font-bold text-white bg-[#2563EB] hover:bg-blue-700 transition-colors">
+            Емтиханды бастау
+          </button>
+        </div>
+      `;
+    }
+
+    function renderExamRunning() {
+      const e = state.exam;
+      const item = e.queue[e.currentIndex];
+      const selected = e.selections[e.currentIndex] || [];
+      const answeredCount = Object.keys(e.selections).filter(k => (e.selections[k] || []).length > 0).length;
+      const progressPct = Math.round(((e.currentIndex + 1) / e.queue.length) * 100);
+
+      return `
+        <div class="space-y-5">
+          <div class="bg-white border border-[#E5E7EB] rounded-2xl p-4 sm:p-5">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-bold text-[#111827]">${e.currentIndex + 1} / ${e.queue.length}</span>
+                <span class="text-xs text-[#4B5563]">Жауап берілді: ${answeredCount}</span>
+                ${e.minutes > 0 ? `
+                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-[#E5E7EB] text-xs font-mono font-bold text-[#111827]">
+                    ⏱ <span id="examTimerDisplay">${formatTime(e.remainingSeconds)}</span>
+                  </span>
+                ` : ''}
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" onclick="toggleExamGrid()"
+                  class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-[#E5E7EB] text-[#111827] hover:bg-gray-50 transition-colors">
+                  ${e.showGrid ? 'Навигаторды жасыру' : 'Навигатор'}
+                </button>
+                <button type="button" onclick="requestFinishExam()"
+                  class="px-3.5 py-1.5 rounded-lg text-xs font-bold text-white bg-[#2563EB] hover:bg-blue-700 transition-colors">
+                  Емтиханды аяқтау
+                </button>
+              </div>
+            </div>
+            <div class="h-1.5 w-full bg-[#E5E7EB] rounded-full overflow-hidden">
+              <div class="h-full bg-[#2563EB] rounded-full transition-all duration-200" style="width: ${progressPct}%"></div>
+            </div>
+          </div>
+
+          <div class="bg-white border border-[#E5E7EB] rounded-2xl p-5 sm:p-7 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <div class="flex items-center gap-2">
+                ${renderModuleBadge(item.module)}
+                ${renderTypeBadge(item.type)}
+              </div>
+              ${item.type > 1 ? `
+                <span class="text-xs font-semibold text-[#4B5563]">
+                  Таңдалды: <strong class="${selected.length === item.type ? 'text-[#16A34A]' : 'text-[#2563EB]'}">${selected.length} / ${item.type}</strong>
+                </span>
+              ` : ''}
+            </div>
+
+            <h2 class="text-base sm:text-lg font-bold text-[#111827] leading-snug mb-5">
+              ${escapeHtml(item.q)}
+            </h2>
+
+            <div class="space-y-2.5">
+              ${item.options.map((opt, idx) => renderOptionButton({
+                opt,
+                idx,
+                type: item.type,
+                isSelected: selected.includes(idx),
+                isChecked: false,
+                onClickAttr: `handleExamOptionClick(${idx})`
+              })).join('')}
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-[#E5E7EB] flex items-center justify-between gap-3">
+              <button type="button" onclick="examPrev()" ${e.currentIndex === 0 ? 'disabled' : ''}
+                class="px-4 py-2.5 rounded-xl text-sm font-semibold border border-[#E5E7EB] bg-white text-[#111827] hover:bg-gray-50 disabled:opacity-40 disabled:cursor-not-allowed transition-colors">
+                ← Артқа
+              </button>
+              ${e.currentIndex < e.queue.length - 1 ? `
+                <button type="button" onclick="examNext()"
+                  class="px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-[#2563EB] hover:bg-blue-700 transition-colors">
+                  Келесі →
+                </button>
+              ` : `
+                <button type="button" onclick="requestFinishExam()"
+                  class="px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-[#16A34A] hover:bg-green-700 transition-colors">
+                  Емтиханды аяқтау
+                </button>
+              `}
+            </div>
+          </div>
+
+          ${e.showGrid ? `
+            <div class="bg-white border border-[#E5E7EB] rounded-2xl p-4 sm:p-5">
+              <div class="text-xs font-bold text-[#4B5563] mb-3">Сұрақтар навигаторы</div>
+              <div class="grid grid-cols-8 sm:grid-cols-12 gap-1.5">
+                ${e.queue.map((_, idx) => {
+                  const hasAns = (e.selections[idx] || []).length > 0;
+                  let cls = hasAns
+                    ? 'bg-[#2563EB] text-white border-[#2563EB]'
+                    : 'bg-white text-[#111827] border-[#E5E7EB] hover:bg-gray-50';
+                  if (idx === e.currentIndex) cls += ' ring-2 ring-[#2563EB] ring-offset-1';
+                  return `
+                    <button type="button" onclick="goToExamIndex(${idx})"
+                      class="h-8 rounded-lg border text-xs font-bold transition-all ${cls}">
+                      ${idx + 1}
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    function renderExamResults() {
+      const e = state.exam;
+      let correctCount = 0;
+      let wrongCount = 0;
+      let unansweredCount = 0;
+      const byType = { 1: { c: 0, t: 0 }, 2: { c: 0, t: 0 }, 3: { c: 0, t: 0 } };
+
+      const reviewItems = e.queue.map((item, idx) => {
+        const sel = e.selections[idx] || [];
+        const isUnanswered = sel.length === 0;
+        const isCorrect = !isUnanswered && isSelectionExactCorrect(item, sel);
+        byType[item.type].t++;
+        if (isCorrect) {
+          correctCount++;
+          byType[item.type].c++;
+        } else if (isUnanswered) {
+          unansweredCount++;
+        } else {
+          wrongCount++;
+        }
+        return { item, idx, sel, isCorrect, isUnanswered };
+      });
+
+      const total = e.queue.length;
+      const pct = Math.round((correctCount / total) * 100);
+      const totalMistakes = wrongCount + unansweredCount;
+
+      const filteredReview = reviewItems.filter(r => {
+        if (e.reviewFilter === 'wrong') return !r.isCorrect;
+        if (e.reviewFilter === 'correct') return r.isCorrect;
+        return true;
+      });
+
+      return `
+        <div class="space-y-6">
+          <div class="bg-white border border-[#E5E7EB] rounded-2xl p-6 sm:p-8 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+              <div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-[#111827]">Нәтиже: ${pct}%</h2>
+                <p class="text-sm text-[#4B5563] mt-1">
+                  Кеткен уақыт: <strong class="text-[#111827]">${formatTime(e.elapsedSeconds)}</strong>
+                </p>
+              </div>
+              <button type="button" onclick="resetExamToSetup()"
+                class="px-4 py-2.5 rounded-xl text-sm font-semibold border border-[#E5E7EB] bg-white text-[#111827] hover:bg-gray-50 transition-colors">
+                Жаңа емтихан
+              </button>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3 mb-5">
+              <div class="p-3.5 rounded-xl border border-[#16A34A]/30 bg-[#F0FDF4] text-center">
+                <div class="text-xl sm:text-2xl font-extrabold text-[#16A34A]">${correctCount}</div>
+                <div class="text-xs font-semibold text-[#16A34A]">Дұрыс</div>
+              </div>
+              <div class="p-3.5 rounded-xl border border-[#DC2626]/30 bg-[#FEF2F2] text-center">
+                <div class="text-xl sm:text-2xl font-extrabold text-[#DC2626]">${wrongCount}</div>
+                <div class="text-xs font-semibold text-[#DC2626]">Қате</div>
+              </div>
+              <div class="p-3.5 rounded-xl border border-[#E5E7EB] bg-white text-center">
+                <div class="text-xl sm:text-2xl font-extrabold text-[#4B5563]">${unansweredCount}</div>
+                <div class="text-xs font-semibold text-[#4B5563]">Жауапсыз</div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-6">
+              ${[1, 2, 3].filter(t => byType[t].t > 0).map(t => `
+                <div class="px-3.5 py-2.5 rounded-xl border border-[#E5E7EB] bg-white flex items-center justify-between text-xs sm:text-sm">
+                  <span class="font-medium text-[#4B5563]">${t} жауапты:</span>
+                  <span class="font-bold text-[#111827]">${byType[t].c} / ${byType[t].t}</span>
+                </div>
+              `).join('')}
+            </div>
+
+            ${totalMistakes > 0 ? `
+              <div class="p-5 rounded-xl border-2 border-[#DC2626]/30 bg-[#FEF2F2] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <h3 class="text-base font-bold text-[#DC2626]">Қателерді бірден бекітіңіз</h3>
+                  <p class="text-xs sm:text-sm text-[#111827]/80 mt-0.5">
+                    Қате немесе жауапсыз қалған ${totalMistakes} сұрақ «Қатемен жұмыс» тізіміне сақталды.
+                  </p>
+                </div>
+                <button type="button" onclick="startExamMistakeDrill()"
+                  class="px-5 py-3 rounded-xl text-sm font-bold text-white bg-[#DC2626] hover:bg-red-700 transition-colors shrink-0">
+                  Қатемен жұмыс жасау (${totalMistakes} сұрақ)
+                </button>
+              </div>
+            ` : `
+              <div class="p-4 rounded-xl border border-[#16A34A]/30 bg-[#F0FDF4] text-center text-sm font-bold text-[#16A34A]">
+                Керемет! Барлық сұрақтарға дұрыс жауап бердіңіз!
+              </div>
+            `}
+          </div>
+
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <h3 class="text-lg font-bold text-[#111827]">Толық талдау</h3>
+              <div class="inline-flex rounded-xl border border-[#E5E7EB] bg-white p-1 gap-1">
+                <button type="button" onclick="setExamReviewFilter('all')"
+                  class="px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors ${e.reviewFilter === 'all' ? 'bg-[#2563EB] text-white' : 'text-[#4B5563] hover:bg-gray-50'}">
+                  Барлығы (${total})
+                </button>
+                <button type="button" onclick="setExamReviewFilter('wrong')"
+                  class="px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors ${e.reviewFilter === 'wrong' ? 'bg-[#DC2626] text-white' : 'text-[#4B5563] hover:bg-gray-50'}">
+                  Тек қателер (${totalMistakes})
+                </button>
+                <button type="button" onclick="setExamReviewFilter('correct')"
+                  class="px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors ${e.reviewFilter === 'correct' ? 'bg-[#16A34A] text-white' : 'text-[#4B5563] hover:bg-gray-50'}">
+                  Тек дұрыстар (${correctCount})
+                </button>
+              </div>
+            </div>
+
+            ${filteredReview.map(({ item, idx, sel, isCorrect, isUnanswered }) => `
+              <div class="bg-white border ${isCorrect ? 'border-[#E5E7EB]' : 'border-[#DC2626]/40'} rounded-2xl p-5">
+                <div class="flex flex-wrap items-center gap-2 mb-2.5">
+                  <span class="text-xs font-bold px-2.5 py-1 rounded-lg border ${isCorrect
+                    ? 'bg-[#F0FDF4] text-[#16A34A] border-[#16A34A]/30'
+                    : 'bg-[#FEF2F2] text-[#DC2626] border-[#DC2626]/30'}">
+                    #${idx + 1} • ${isCorrect ? 'Дұрыс' : (isUnanswered ? 'Жауапсыз' : 'Қате')}
+                  </span>
+                  ${renderModuleBadge(item.module)}
+                  ${renderTypeBadge(item.type)}
+                </div>
+                <p class="text-sm sm:text-base font-bold text-[#111827] mb-3.5">${escapeHtml(item.q)}</p>
+                <div class="space-y-2">
+                  ${item.options.map((opt, oIdx) => renderOptionButton({
+                    opt,
+                    idx: oIdx,
+                    type: item.type,
+                    isSelected: sel.includes(oIdx),
+                    isChecked: true,
+                    onClickAttr: ''
+                  })).join('')}
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function setExamModule(m) { state.exam.moduleFilter = m; render(); }
+    function setExamPool(p) { state.exam.pool = p; render(); }
+    function setExamCount(c) { state.exam.count = c; render(); }
+    function setExamMinutes(m) { state.exam.minutes = m; render(); }
+    function toggleExamGrid() { state.exam.showGrid = !state.exam.showGrid; render(); }
+    function examPrev() { if (state.exam.currentIndex > 0) { state.exam.currentIndex--; render(); } }
+    function examNext() { if (state.exam.currentIndex < state.exam.queue.length - 1) { state.exam.currentIndex++; render(); } }
+    function goToExamIndex(i) { state.exam.currentIndex = i; render(); }
+    function setExamReviewFilter(f) { state.exam.reviewFilter = f; render(); }
+    function resetExamToSetup() { state.exam.phase = 'setup'; render(); }
+
+    // =========================================================================
+    // 8. MISTAKES REVIEW MODE ("ҚАТЕМЕН ЖҰМЫС")
+    // =========================================================================
+    function initMistakeDrill(idsArray, label, isExamDrill = false) {
+      const uniqueIds = Array.from(new Set(idsArray));
+      const rawList = RAW_QUESTIONS.filter(q => uniqueIds.includes(q.id));
+      state.mistakes.queue = shuffleArray(rawList).map(q => prepareQuestion(q, true));
+      state.mistakes.selected = [];
+      state.mistakes.checked = false;
+      state.mistakes.sourceLabel = label;
+      state.mistakes.totalStarted = state.mistakes.queue.length;
+      state.mistakes.resolvedCount = 0;
+      state.mistakes.isExamDrill = isExamDrill;
+    }
+
+    function startExamMistakeDrill() {
+      if (!state.exam.lastMissedIds.length) return;
+      initMistakeDrill(state.exam.lastMissedIds, 'Емтихан қателері', true);
+      state.activeTab = 'mistakes';
+      render();
+    }
+
+    function openMistakesTab() {
+      state.activeTab = 'mistakes';
+      if (!state.mistakes.isExamDrill || state.mistakes.queue.length === 0) {
+        initMistakeDrill(Array.from(state.savedMistakes), 'Барлық сақталған қателер', false);
+      }
+      render();
+    }
+
+    function handleMistakeOptionClick(optIdx) {
+      const m = state.mistakes;
+      if (m.checked || m.queue.length === 0) return;
+      const item = m.queue[0];
+
+      if (item.type === 1) {
+        m.selected = [optIdx];
+        m.checked = true;
+        if (isSelectionExactCorrect(item, [optIdx])) {
+          removeMistakeId(item.id);
+          showToast('Қате түзетілді және тізімнен алынды ✓');
+        }
+        render();
+      } else {
+        const pos = m.selected.indexOf(optIdx);
+        if (pos >= 0) m.selected.splice(pos, 1);
+        else m.selected.push(optIdx);
+        render();
+      }
+    }
+
+    function checkMistakeMultiAnswer() {
+      const m = state.mistakes;
+      if (m.checked || m.queue.length === 0) return;
+      if (m.selected.length === 0) {
+        showToast('Алдымен жауап нұсқаларын таңдаңыз');
+        return;
+      }
+      const item = m.queue[0];
+      m.checked = true;
+      if (isSelectionExactCorrect(item, m.selected)) {
+        removeMistakeId(item.id);
+        showToast('Қате түзетілді және тізімнен алынды ✓');
+      }
+      render();
+    }
+
+    function nextMistakeQuestion() {
+      const m = state.mistakes;
+      if (!m.checked || m.queue.length === 0) return;
+      const current = m.queue.shift();
+      const wasCorrect = isSelectionExactCorrect(current, m.selected);
+
+      if (wasCorrect) {
+        m.resolvedCount++;
+      } else {
+        const raw = RAW_QUESTIONS.find(r => r.id === current.id);
+        if (raw) m.queue.push(prepareQuestion(raw, true));
+      }
+      m.selected = [];
+      m.checked = false;
+      render();
+    }
+
+    function requestClearAllMistakes() {
+      showModal({
+        title: 'Қателер тізімін тазалау',
+        message: 'Сақталған барлық қате сұрақтарды тізімнен өшіруді растайсыз ба?',
+        confirmText: 'Тазалау',
+        onConfirm: () => {
+          state.savedMistakes.clear();
+          persistMistakes();
+          state.mistakes.queue = [];
+          state.mistakes.selected = [];
+          state.mistakes.checked = false;
+          state.mistakes.isExamDrill = false;
+          showToast('Қателер тізімі тазаланды');
+          render();
+        }
+      });
+    }
+
+    function renderMistakes() {
+      const m = state.mistakes;
+      if (m.queue.length === 0) {
+        const wasDrilling = m.totalStarted > 0 && m.resolvedCount > 0;
+        return `
+          <div class="bg-white border border-[#E5E7EB] rounded-2xl p-8 sm:p-12 text-center shadow-sm">
+            <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-[#F0FDF4] border border-[#16A34A]/30 flex items-center justify-center text-[#16A34A]">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+              </svg>
+            </div>
+            <h2 class="text-xl sm:text-2xl font-bold text-[#111827] mb-2">
+              ${wasDrilling ? 'Барлық қателер сәтті түзетілді!' : 'Қате кеткен сұрақтар жоқ'}
+            </h2>
+            <p class="text-sm text-[#4B5563] max-w-md mx-auto mb-6">
+              ${wasDrilling
+                ? `Сіз ${m.resolvedCount} сұрақтың барлығына дұрыс жауап бердіңіз.`
+                : 'Дайындық немесе Емтихан режимінде қате жіберген сұрақтарыңыз осында автоматты түрде жиналады.'}
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-3">
+              ${state.savedMistakes.size > 0 ? `
+                <button type="button" onclick="initMistakeDrill(Array.from(state.savedMistakes), 'Барлық сақталған қателер', false); render();"
+                  class="px-5 py-2.5 rounded-xl text-sm font-bold text-white bg-[#DC2626] hover:bg-red-700 transition-colors">
+                  Қалған қателер (${state.savedMistakes.size})
+                </button>
+              ` : ''}
+              <button type="button" onclick="switchTab('exam')"
+                class="px-5 py-2.5 rounded-xl text-sm font-bold text-white bg-[#2563EB] hover:bg-blue-700 transition-colors">
+                Емтиханға өту
+              </button>
+            </div>
+          </div>
+        `;
+      }
+
+      const item = m.queue[0];
+      const isCorrect = m.checked && isSelectionExactCorrect(item, m.selected);
+
+      return `
+        <div class="space-y-5">
+          <div class="bg-white border border-[#E5E7EB] rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="text-base sm:text-lg font-bold text-[#111827]">
+                Қатемен жұмыс — ${m.queue.length} сұрақ қалды
+              </h2>
+              <p class="text-xs text-[#4B5563] mt-0.5">${escapeHtml(m.sourceLabel)} • Түзетілді: ${m.resolvedCount}</p>
+            </div>
+            <button type="button" onclick="requestClearAllMistakes()"
+              class="px-3.5 py-1.5 rounded-lg text-xs font-semibold border border-[#E5E7EB] bg-white text-[#DC2626] hover:bg-[#FEF2F2] transition-colors">
+              Тізімді тазалау
+            </button>
+          </div>
+
+          <div class="bg-white border border-[#E5E7EB] rounded-2xl p-5 sm:p-7 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-[#FEF2F2] text-[#DC2626] border border-[#DC2626]/30">#${item.id}</span>
+                ${renderModuleBadge(item.module)}
+                ${renderTypeBadge(item.type)}
+              </div>
+              ${item.type > 1 && !m.checked ? `
+                <span class="text-xs font-semibold text-[#4B5563]">
+                  Таңдалды: <strong class="${m.selected.length === item.type ? 'text-[#16A34A]' : 'text-[#2563EB]'}">${m.selected.length} / ${item.type}</strong>
+                </span>
+              ` : ''}
+            </div>
+
+            <h3 class="text-base sm:text-lg font-bold text-[#111827] leading-snug mb-5">
+              ${escapeHtml(item.q)}
+            </h3>
+
+            <div class="space-y-2.5">
+              ${item.options.map((opt, idx) => renderOptionButton({
+                opt,
+                idx,
+                type: item.type,
+                isSelected: m.selected.includes(idx),
+                isChecked: m.checked,
+                onClickAttr: `handleMistakeOptionClick(${idx})`
+              })).join('')}
+            </div>
+
+            ${item.type > 1 && !m.checked ? `
+              <div class="mt-5">
+                <button type="button" onclick="checkMistakeMultiAnswer()"
+                  class="w-full sm:w-auto px-6 py-2.5 rounded-xl text-sm font-bold text-white bg-[#2563EB] hover:bg-blue-700 transition-colors">
+                  Жауапты тексеру
+                </button>
+              </div>
+            ` : ''}
+
+            ${m.checked ? `
+              <div class="mt-5 p-3.5 rounded-xl border text-sm font-semibold ${isCorrect
+                ? 'bg-[#F0FDF4] border-[#16A34A]/40 text-[#16A34A]'
+                : 'bg-[#FEF2F2] border-[#DC2626]/40 text-[#DC2626]'}">
+                ${isCorrect
+                  ? '✓ Дұрыс! Сұрақ қателер тізімінен сәтті алынды.'
+                  : '✕ Қайтадан қате. Бұл сұрақ меңгерілгенше тізім соңында қайта беріледі.'}
+              </div>
+              <div class="mt-5 flex justify-end">
+                <button type="button" onclick="nextMistakeQuestion()"
+                  class="px-6 py-2.5 rounded-xl text-sm font-bold text-white bg-[#2563EB] hover:bg-blue-700 transition-colors">
+                  Келесі сұрақ →
+                </button>
+              </div>
+            ` : ''}
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 9. QUESTION BANK ("СҰРАҚТАР БАЗАСЫ")
+    // =========================================================================
+    function getFilteredBankQuestions() {
+      const b = state.bank;
+      const q = b.search.trim().toLowerCase();
+      return getFilteredRawQuestions(b.filter, b.moduleFilter).filter(item => {
+        if (!q) return true;
+        return item.q.toLowerCase().includes(q)
+          || item.correct.some(v => v.toLowerCase().includes(q))
+          || item.wrong.some(v => v.toLowerCase().includes(q));
+      });
+    }
+
+    function renderBank() {
+      const b = state.bank;
+      const modBase = getByModule(b.moduleFilter);
+      const cAll = modBase.length;
+      const c1 = modBase.filter(q => q.type === 1).length;
+      const c2 = modBase.filter(q => q.type === 2).length;
+      const c3 = modBase.filter(q => q.type === 3).length;
+      const cBm = modBase.filter(q => state.bookmarks.has(q.id)).length;
+
+      const modTabs = [
+        { key: 'all', label: 'Барлық модуль (168)' },
+        { key: '1', label: '1-модуль (75)' },
+        { key: '2', label: '2-модуль (93)' }
+      ];
+
+      const filters = [
+        { key: 'all', label: `Барлығы (${cAll})` },
+        { key: 'type1', label: `1 жауапты (${c1})` },
+        { key: 'type2', label: `2 жауапты (${c2})` },
+        { key: 'type3', label: `3 жауапты (${c3})` },
+        { key: 'bookmarks', label: `Қиын сұрақтар ★ (${cBm})` }
+      ];
+
+      return `
+        <div class="space-y-5">
+          <div class="bg-white border border-[#E5E7EB] rounded-2xl p-4 sm:p-5 space-y-3.5">
+            <div class="flex flex-wrap gap-2 pb-3 border-b border-[#E5E7EB]">
+              ${modTabs.map(m => `
+                <button type="button" onclick="setBankModule('${m.key}')"
+                  class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold border transition-colors ${b.moduleFilter === m.key
+                    ? 'bg-[#111827] text-white border-[#111827]'
+                    : 'bg-white text-[#4B5563] border-[#E5E7EB] hover:bg-gray-50 hover:text-[#111827]'}">
+                  ${m.label}
+                </button>
+              `).join('')}
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3">
+              <div class="relative flex-1">
+                <svg class="w-4 h-4 text-[#4B5563] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+                </svg>
+                <input type="text" value="${escapeHtml(b.search)}" oninput="onBankSearch(this.value)"
+                  placeholder="168 сұрақ ішінен іздеу..."
+                  class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-[#E5E7EB] bg-white text-sm text-[#111827] placeholder-[#4B5563] focus:outline-none focus:border-[#2563EB]" />
+              </div>
+              <button type="button" onclick="toggleBankHideAnswers()"
+                class="px-4 py-2.5 rounded-xl text-sm font-semibold border transition-colors shrink-0 ${b.hideAnswers
+                  ? 'bg-[#2563EB] text-white border-[#2563EB]'
+                  : 'bg-white text-[#111827] border-[#E5E7EB] hover:bg-gray-50'}">
+                ${b.hideAnswers ? 'Жауаптарды көрсету' : 'Жауаптарды жасыру'}
+              </button>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+              ${filters.map(f => `
+                <button type="button" onclick="setBankFilter('${f.key}')"
+                  class="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-semibold border transition-colors ${b.filter === f.key
+                    ? 'bg-[#2563EB] text-white border-[#2563EB]'
+                    : 'bg-white text-[#4B5563] border-[#E5E7EB] hover:bg-gray-50'}">
+                  ${f.label}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <div id="bankListContainer" class="space-y-3">
+            ${renderBankCards(getFilteredBankQuestions())}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderBankCards(list) {
+      const b = state.bank;
+      if (list.length === 0) {
+        return `<div class="bg-white border border-[#E5E7EB] rounded-2xl p-8 text-center text-sm text-[#4B5563]">Сұрақтар табылмады.</div>`;
+      }
+      return list.map(item => {
+        const isBookmarked = state.bookmarks.has(item.id);
+        const showAns = !b.hideAnswers || b.revealedIds.has(item.id);
+        const allVariants = [
+          ...item.correct.map(t => ({ text: t, isCorrect: true })),
+          ...item.wrong.map(t => ({ text: t, isCorrect: false }))
+        ];
+
+        return `
+          <div class="bg-white border border-[#E5E7EB] rounded-2xl p-5">
+            <div class="flex items-start justify-between gap-3 mb-3">
+              <div class="space-y-1.5">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="text-xs font-bold text-[#4B5563]">#${item.id}</span>
+                  ${renderModuleBadge(item.module)}
+                  ${renderTypeBadge(item.type)}
+                </div>
+                <h3 class="text-sm sm:text-base font-bold text-[#111827] leading-snug">${escapeHtml(item.q)}</h3>
+              </div>
+              <button type="button" onclick="toggleBookmark(${item.id})" title="Қиын сұраққа сақтау"
+                class="text-lg leading-none px-2.5 py-1 rounded-lg border border-[#E5E7EB] hover:bg-gray-50 transition-colors shrink-0 ${isBookmarked ? 'text-[#D97706]' : 'text-[#4B5563]'}">
+                ${isBookmarked ? '★' : '☆'}
+              </button>
+            </div>
+
+            <div class="space-y-1.5 mt-3">
+              ${allVariants.map((v, i) => {
+                const highlight = showAns && v.isCorrect;
+                return `
+                  <div class="px-3.5 py-2 rounded-xl border text-xs sm:text-sm flex items-center gap-2.5 ${highlight
+                    ? 'bg-[#F0FDF4] border-[#16A34A]/40 text-[#16A34A] font-semibold'
+                    : 'bg-white border-[#E5E7EB] text-[#4B5563]'}">
+                    <span class="font-bold shrink-0">${highlight ? '✓' : LETTERS[i] + '.'}</span>
+                    <span>${escapeHtml(v.text)}</span>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+            ${!showAns ? `
+              <div class="mt-3">
+                <button type="button" onclick="revealBankAnswer(${item.id})"
+                  class="px-3.5 py-1.5 rounded-lg text-xs font-semibold border border-[#E5E7EB] bg-white text-[#111827] hover:bg-gray-50 transition-colors">
+                  Дұрыс жауапты көрсету
+                </button>
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function setBankModule(m) { state.bank.moduleFilter = m; render(); }
+    function onBankSearch(val) {
+      state.bank.search = val;
+      const el = document.getElementById('bankListContainer');
+      if (el) el.innerHTML = renderBankCards(getFilteredBankQuestions());
+    }
+    function setBankFilter(f) { state.bank.filter = f; render(); }
+    function toggleBankHideAnswers() { state.bank.hideAnswers = !state.bank.hideAnswers; state.bank.revealedIds.clear(); render(); }
+    function revealBankAnswer(id) { state.bank.revealedIds.add(id); render(); }
+
+    // =========================================================================
+    // 10. KEYBOARD SHORTCUTS (1–8, Enter, ArrowLeft, ArrowRight)
+    // =========================================================================
+    document.addEventListener('keydown', (ev) => {
+      if (ev.target.tagName === 'INPUT' || ev.target.tagName === 'TEXTAREA') return;
+      if (!document.getElementById('modalOverlay').classList.contains('hidden')) return;
+
+      const num = parseInt(ev.key, 10);
+      if (num >= 1 && num <= 8) {
+        const optIdx = num - 1;
+        if (state.activeTab === 'practice' && state.practice.queue[state.practice.currentIndex]) {
+          if (optIdx < state.practice.queue[state.practice.currentIndex].options.length) {
+            handlePracticeOptionClick(optIdx);
+          }
+        } else if (state.activeTab === 'exam' && state.exam.phase === 'running' && state.exam.queue[state.exam.currentIndex]) {
+          if (optIdx < state.exam.queue[state.exam.currentIndex].options.length) {
+            handleExamOptionClick(optIdx);
+          }
+        } else if (state.activeTab === 'mistakes' && state.mistakes.queue[0]) {
+          if (optIdx < state.mistakes.queue[0].options.length) {
+            handleMistakeOptionClick(optIdx);
+          }
+        }
+      } else if (ev.key === 'Enter') {
+        if (state.activeTab === 'practice') {
+          const p = state.practice;
+          const item = p.queue[p.currentIndex];
+          if (!item) return;
+          if (item.type > 1 && !p.checked[p.currentIndex]) checkPracticeMultiAnswer();
+          else practiceNext();
+        } else if (state.activeTab === 'exam' && state.exam.phase === 'running') {
+          examNext();
+        } else if (state.activeTab === 'mistakes' && state.mistakes.queue[0]) {
+          const m = state.mistakes;
+          if (m.queue[0].type > 1 && !m.checked) checkMistakeMultiAnswer();
+          else if (m.checked) nextMistakeQuestion();
+        }
+      } else if (ev.key === 'ArrowRight') {
+        if (state.activeTab === 'practice') practiceNext();
+        else if (state.activeTab === 'exam' && state.exam.phase === 'running') examNext();
+        else if (state.activeTab === 'mistakes' && state.mistakes.checked) nextMistakeQuestion();
+      } else if (ev.key === 'ArrowLeft') {
+        if (state.activeTab === 'practice') practicePrev();
+        else if (state.activeTab === 'exam' && state.exam.phase === 'running') examPrev();
+      }
+    });
+
+    // =========================================================================
+    // 11. NAVIGATION & MAIN RENDER
+    // =========================================================================
+    function switchTab(tab) {
+      if (tab === 'mistakes') {
+        openMistakesTab();
+        return;
+      }
+      state.activeTab = tab;
+      render();
+    }
+
+    function updateNavTabs() {
+      document.querySelectorAll('.nav-tab').forEach(btn => {
+        const isActive = btn.dataset.tab === state.activeTab;
+        btn.className = isActive
+          ? 'nav-tab flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-semibold whitespace-nowrap transition-colors bg-[#2563EB] text-white'
+          : 'nav-tab flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-semibold whitespace-nowrap transition-colors bg-white text-[#4B5563] hover:bg-gray-50 hover:text-[#111827]';
+      });
+    }
+
+    document.querySelectorAll('.nav-tab').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    function render() {
+      updateNavTabs();
+      updateMistakesBadge();
+      const root = document.getElementById('appRoot');
+      if (state.activeTab === 'practice') root.innerHTML = renderPractice();
+      else if (state.activeTab === 'exam') root.innerHTML = renderExam();
+      else if (state.activeTab === 'mistakes') root.innerHTML = renderMistakes();
+      else root.innerHTML = renderBank();
+    }
+
+    // Initialize
+    initPractice();
+    updateMistakesBadge();
+    render();
+  </script>
+</body>
+</html>
